@@ -1,0 +1,15 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / tooling
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python caches (tools/scripts)
+__pycache__/
+*.pyc
+

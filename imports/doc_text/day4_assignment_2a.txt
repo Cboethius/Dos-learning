@@ -1,0 +1,18 @@
+NS 2026-March_HRES_Assignment DAY4_10Mar26_2
+1/ Please check once more, complete and submit your assignment from yesterday.
+New Starters-March_HRES_Assignment DAY 3_09Mar26 – Fill out form
+Right after I will check it so that you can still review your results and collect your questions before tomorrow’s session.
+2/ Please check once more and complete, if not done yet, assignment from today afternoon, which you received in a meetings chat. I will check it later in the evening only and will send You the feedback.
+3/ Use your own training tours for the self-study and practice.
+XIT260000534 - Alejandra
+XIT260000535 - Fanny
+XIT260000178 – Christian
+Various e-mail types are hidden under Others button available inside of  hotel booking form.
+Availability check email (available on not yet booked bookings only)
+General email
+Reconfirm email (not available on not yet booked bookings)
+Change booking email (not available on not yet booked or Confirmed A bookings)
+Please check pre-set texts, format and information included in various types of DOS emails and get an idea about possible usage of these. Note that not all listed email types are available for all booking statuses. Can you guess why?
+Send examples of the emails, 1 per each type is enough, to testsupplier email address + cc to Yourself. Monitor how/if your booking status gets changed after email sending.
+Please send all e-mails to testsupplier@kuonitumlare.com with copy to Yourself. Some suppliers have this email address already pre-set, some not, so please don’t forget to change it ALWAYS.
+Have fun working and GOOD LUCK!

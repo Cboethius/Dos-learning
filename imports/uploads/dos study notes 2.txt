@@ -1,0 +1,428 @@
+DOS Manual - 2.0.0 Business Glossary
+2.4.0 Symbols in DOS
+Symbol
+Name
+Meaning
+In Operations
+Green Ball Icon
+When agent has been invoiced by Tumlare
+Blue Check Mark Icon
+Pending operations - updated inside the booking form (or from outside views) by operations staff for pendings caused by the suppliers or internal struggles, need to always have a reason explained in the Internal Comment field
+Yellow Check Mark Icon
+Pending Sales - updated inside the booking forms (or from outside views) by operations staff for pendings caused by sales, need to have a reason explained in Internal Comment field
+Red Tour Line
+Flagged tour - sales has flagged the tour to have special attention. There needs to always have a reason in Tour document. These tours are operated by all destination and offshore offices. Special attention is needed for these types of tours.
+Stop Sign Icon
+Booking lies in closed period of the supplier
+Pink Bookings
+These bookings are optional bookings which are sold to client outside the package.
+Green Bookings
+These are ONLY for RST when menu description field has been edited
+Red X Icon
+It shows deleted attachments. meal plans, segment Itinerary
+Blue Booking Line
+Under master tour. Indicates that the supplier is selected as automated booking email "Yes"
+Exclamation Point
+This means that the cancellation email has sent to the hotel closer than 35 days prior the arrival date.
+X in front of Bookings
+This symbol is visible if we click on the delete button by mistake. To remove it click on 'Delete' button again
+Follow up High Priority
+If "Critical Supplier" is marked "Yes" in the Supplier Master DB then this is shown in "Tumlare Operations DB" with a symbol of a red flag and exclamation mark in the view "Reference No" and "My Masters". Let us check the same below.
+Yellow Medallion Icon
+Shows us if a booking needs prepayment either by invoice or credit card
+Paperclip symbol
+Shows in all the KT Operation views with lists of bookings, if an attachment is present in the booking.
+If showing near a sent email, states that the email contains an attachment.
+Deviator
+Shows in all the views with booking lists if the Deviator = Yes
+Auto-reconfirmation
+Supplier / Booking is setup for Automatic Reconfirmation
+Parallel Groups
+In CS View and Reference No. View, shows if tour is set as Parallel in Tour Document.
+Symbol
+Name
+Meaning
+In Messaging
+Red Ball Icon+Blue down Arrow Icon
+In Messaging DB - decrease in number of pax
+Red Ball Icon+Blue left Arrow Icon
+In Messaging DB - pax no remains the same, only rooming has changed
+Red Ball Icon
+Date change alert - the tour departure date has been changed by sales
+Red Ball Icon+Blue up Arrow Icon
+Increase in number of PAX
+Green Diamond Icon
+Messaging DB - when note is coming back from the pending box
+Unopened White Envelope
+Manually written note with softer deadline i.e within one working day or set dealine mention in the subject field
+Unopened Yellow Envelope
+Manually written note with urgent requests  Answer needed within next working day
+Unopened Red Envelope
+Manually written note with very urgent requests and to be completed within same day (Request must be sent at least 2 h before COB)
+Yellow Triangle
+In Messaging DB - difficult dates of hotels, visible on pax and date change alerts
+Electronic Signal
+When there is a change in Tour name we see this symbol so that the offer in QUOS is with a different name compared to the name in DOS.
+Symbol
+Name
+Meaning
+in Hotel Bookings by HTL PIC
+Yellow Booking Line
+Status is Confirmed and there is a booking indicator
+Green Booking Line
+Status is Confirmed and there is no indicator, status is Confirmed A or Confirmed V.
+Black Booking Line
+Any Status except Confirmed, Confirmed A, Confirmed V
+Status
+Indicator
+Color
+Confirmed
+Yes
+Yellow
+Confirmed
+No
+Green
+Confirmed V
+Yes
+Green
+Confirmed V
+No
+Green
+Confirmed A
+Yes
+Green
+Confirmed A
+No
+Green
+Any other status
+Yes
+Black
+Any other status
+No
+Black
+Symbol
+Name
+Meaning
+In HTL Master
+Blue ball Icon
+“Available on Extranet” is marked “Yes”
+Green diamond Icon
+Appears in case there is a value in “Select Hotel” field in section "For Linking Hotel with JTB Hotels” as shown below.
+In view By Procurement Manager, if supplier master has: 1) KT procurement manager assigned, 2) Contrac ted = Yes
+Also applies to other supplier types.
+Symbol
+Name
+Meaning
+In GRP Allotment DB
+Red ball Icon
+it appears when an allotment overlaps during a difficult period
+Yellow ball Icon
+it indicates that the allotment overlaps a special period.
+Star Icon
+Date is setup for Auto-confirm from Allotment
+See Also
+DOS Manual - 2.0.0 Business Glossary
+2.4.0 Symbols in DOS
+Symbol
+Name
+Meaning
+In Operations
+Green Ball Icon
+When agent has been invoiced by Tumlare
+Blue Check Mark Icon
+Pending operations - updated inside the booking form (or from outside views) by operations staff for pendings caused by the suppliers or internal struggles, need to always have a reason explained in the Internal Comment field
+Yellow Check Mark Icon
+Pending Sales - updated inside the booking forms (or from outside views) by operations staff for pendings caused by sales, need to have a reason explained in Internal Comment field
+Red Tour Line
+Flagged tour - sales has flagged the tour to have special attention. There needs to always have a reason in Tour document. These tours are operated by all destination and offshore offices. Special attention is needed for these types of tours.
+Stop Sign Icon
+Booking lies in closed period of the supplier
+Pink Bookings
+These bookings are optional bookings which are sold to client outside the package.
+Green Bookings
+These are ONLY for RST when menu description field has been edited
+Red X Icon
+It shows deleted attachments. meal plans, segment Itinerary
+Blue Booking Line
+Under master tour. Indicates that the supplier is selected as automated booking email "Yes"
+Exclamation Point
+This means that the cancellation email has sent to the hotel closer than 35 days prior the arrival date.
+X in front of Bookings
+This symbol is visible if we click on the delete button by mistake. To remove it click on 'Delete' button again
+Follow up High Priority
+If "Critical Supplier" is marked "Yes" in the Supplier Master DB then this is shown in "Tumlare Operations DB" with a symbol of a red flag and exclamation mark in the view "Reference No" and "My Masters". Let us check the same below.
+Yellow Medallion Icon
+Shows us if a booking needs prepayment either by invoice or credit card
+Paperclip symbol
+Shows in all the KT Operation views with lists of bookings, if an attachment is present in the booking.
+If showing near a sent email, states that the email contains an attachment.
+Deviator
+Shows in all the views with booking lists if the Deviator = Yes
+Auto-reconfirmation
+Supplier / Booking is setup for Automatic Reconfirmation
+Parallel Groups
+In CS View and Reference No. View, shows if tour is set as Parallel in Tour Document.
+Symbol
+Name
+Meaning
+In Messaging
+Red Ball Icon+Blue down Arrow Icon
+In Messaging DB - decrease in number of pax
+Red Ball Icon+Blue left Arrow Icon
+In Messaging DB - pax no remains the same, only rooming has changed
+Red Ball Icon
+Date change alert - the tour departure date has been changed by sales
+Red Ball Icon+Blue up Arrow Icon
+Increase in number of PAX
+Green Diamond Icon
+Messaging DB - when note is coming back from the pending box
+Unopened White Envelope
+Manually written note with softer deadline i.e within one working day or set dealine mention in the subject field
+Unopened Yellow Envelope
+Manually written note with urgent requests  Answer needed within next working day
+Unopened Red Envelope
+Manually written note with very urgent requests and to be completed within same day (Request must be sent at least 2 h before COB)
+Yellow Triangle
+In Messaging DB - difficult dates of hotels, visible on pax and date change alerts
+Electronic Signal
+When there is a change in Tour name we see this symbol so that the offer in QUOS is with a different name compared to the name in DOS.
+Symbol
+Name
+Meaning
+in Hotel Bookings by HTL PIC
+Yellow Booking Line
+Status is Confirmed and there is a booking indicator
+Green Booking Line
+Status is Confirmed and there is no indicator, status is Confirmed A or Confirmed V.
+Black Booking Line
+Any Status except Confirmed, Confirmed A, Confirmed V
+Status
+Indicator
+Color
+Confirmed
+Yes
+Yellow
+Confirmed
+No
+Green
+Confirmed V
+Yes
+Green
+Confirmed V
+No
+Green
+Confirmed A
+Yes
+Green
+Confirmed A
+No
+Green
+Any other status
+Yes
+Black
+Any other status
+No
+Black
+Symbol
+Name
+Meaning
+In HTL Master
+Blue ball Icon
+“Available on Extranet” is marked “Yes”
+Green diamond Icon
+Appears in case there is a value in “Select Hotel” field in section "For Linking Hotel with JTB Hotels” as shown below.
+In view By Procurement Manager, if supplier master has: 1) KT procurement manager assigned, 2) Contrac ted = Yes
+Also applies to other supplier types.
+Symbol
+Name
+Meaning
+In GRP Allotment DB
+Red ball Icon
+it appears when an allotment overlaps during a difficult period
+Yellow ball Icon
+it indicates that the allotment overlaps a special period.
+Star Icon
+Date is setup for Auto-confirm from Allotment
+See Also
+OS Manual - 16.0.0 Booking Indicators
+16.1.0 List of indicators
+List of indicators
+There are many indicators to choose from, however not all of them are used any more.
+Some indicators will need some more explanation, therefore there are separate sections created for them. The rest have been explained briefly below:
+Low: Not used
+High: Used when the Confirmed rate is higher than the Target rate. See more on High Indicator: Notes Link
+Man: Not used
+Kickout & Kickout Avoided:
+·KickOut is used in the case of a kickout, to mark the hotel that relocated the group.
+·The status of the booking will need to be ‘Cancelled – Kickout’.
+·This indicator does not need to be removed in MAT stage.
+·Alternative hotel’s booking form will need to be created and marked as ‘Confirmed’.
+·KickOut Avoided is used when the kickout is successfully negotiated away.
+·The status of the booking will need to be ‘Confirmed – KickOut Avoided’.
+·In both cases, the Pending tick will need to be marked as ‘No’.
+Please see more on the Kick-Out process from here: Notes Link
+On Option: Used to mark bookings that are being held on option. Please see more on the ‘On Option’ indicator here: Notes Link
+JTB/Kuoni Allotment:
+·JTB Allotment is used in case this booking is making use of rooms from JTB’s allotment, from TDS.
+·KUONI Allotment is used in case the booking is making use of rooms from Kuoni’s allotment, from AS400.
+·A clear remark will need to be inserted to the Internal comments field.
+·Hotel should be aware of this, as well as any other relevant party, according to your team’s procedures.
+·Pending tick in both cases should be marked as ‘No’.
+·These indicators are not removed at MAT stage.
+Partial: Used to mark partial bookings (hotel was not able to confirm all requested rooms/nights). Please see more on the use of the partial indicator here: Notes Link
+Must Content:
+·Must Content indicator is exclusively used by the sales office.
+·It indicates that the content of the service is a MUST. Example: speciality dish to be included in RST menu, regardless of restaurant supplier chosen. Clarification should also be included in Internal Comments by Sales office (i.e. Must: Pizza)
+·This indicator is not removed at the MAT stage, it will have to stay with the booking throughout, no matter what the status is.
+Must to have:
+·Must to have indicator is exclusively used by the sales office.
+·It indicates that this hotel/supplier is a MUST. Mainly used by the Japanese market.
+·This indicator is not removed at the MAT stage, it will have to stay with the booking throughout, no matter what the status is.
+·Pending tick in this case will depend on the actual status of the booking, this indicator does not have an impact on it.
+Guaranteed: Not used
+Allotment:
+·Allotment indicator is used when for some reason the booking is made from allotment, but it cannot be properly updated in the system.
+·The most common case is to use Allotment indicator together with Future Contract indicator if the booking is from future allotment. It is crucial to use both of the indicators to be able to find the bookings later.
+·Always add an alert for yourself to keep checking if allotment has input to DOS.
+·As soon as the future allotment is loaded to the system, the bookings need to be updated to avoid double bookings from allotment.
+·The other case where this indicator is used, is SRT tours – Reuro and GDs. In this case allotment is reduced manually from the allotment database.
+·All bookings marked with the Allotment indicator can be found in ACC Booking – High/Low/Loc/WL/Pending view.
+·Pending tick should be marked as ‘No’.
+Future Contract: Used to mark bookings that have been confirmed with contracted rates, but the contract is not ready yet. Please see more on the use of the Future Contract indicator here:Notes Link
+Visa: Not used any more
+Not Accepted by SO:
+·Not accepted by SO indicator is used in cases where sales has not accepted the hotel for some reason (rates, location, blacklisted), but we keep the hotel confirmed for safety.
+·The reason of sales not accepting the hotel must be written in the Internal Comments field.
+·An alternative hotel must be found.
+·As soon as the alternative is found, the hotel must be released.
+·Pending tick must be marked as ‘Yes’ while confirmed, and as ‘No’ when cancelled.
+·In case the hotel is released, keep the indicator, so that this hotel would not be contacted again for the same group.
+·In case the hotel is in the end accepted, the indicator should be removed, and pending tick marked as ‘No’.
+ETA: Not used
+Booked on MAT:
+·Booked on MAT is normally used by the sales office or by HRES in agreement with the sales office.
+·There is no need to take action with these bookings in the GOH stage.
+·As soon as the group is MAT, the hotel has to be booked.
+·As soon as the hotel is confirmed, the indicator should be removed.
+·Pending tick will be marked as ‘No’ as long as the booking remains Not Yet Booked.
+·As soon as the group is MAT and the booking email is sent out, the pending tick will be marked as ‘Yes’ and after that treated as a normal booking.
+Tumlare Transfer: Not used any more, however can be used when transferring.
+TRP not poss: when not possible to confirm triple(s) – Whether because a hotel never ever has triple, or because not available at request stage
+, "Pre-Purchased Booking", is available for TRN & ENT, to be used for bookings that are confirmed and already sold to the agent (agent guarantees payment to KT).
+For Switzerland, it is used for Glacier Express trains where we have pre-purchased seats for summer 2025 (non-refundable).  DOS updates are currently in progress.  All these bookings will be updated with the booking number.
+It can be used also in other destinations with the same case.
+The responsibility to use the new booking indicator is with DO.
+Driver: to be used by HRES users to indicate that a booking is only for driver accommodation (i.e. 1 SWB).
+To be Approved by SO:
+Is used when a request to approve the arrangement has been sent to SO and DO is waiting for a response, Some examples:
+·A supplier will only confirm service when we pay a deposit, this info is sent to sales and DO needs their ok to pay.
+·An entrance can only be purchased, cannot simply be booked, DO needs sales ok to buy the tickets.
+·DO has sent a supplier suggestion to Sales and they need SO to agree with the suggestion.
+A clarification is always added as internal comment.
+Does not substitute Pending Sales, as it’s more specific on the reason it’s pending
+Not Yet Open for Sales:
+(especially ENT) it’s too early to book the service, DO is waiting for the supplier to open the sales.
+DO monitors the bookings and book the services once the sale is open.
+When booking indicator is present in the booking, there’s no need to push DO for confirmation.
+__________________________
+22 September 2023
+We have added new indicator HANDLED LOCALLY which was requested from the north as most tours are operated in TLL, but sometimes they need a service to be booked by Local Office, hence the indicator.
+Does not apply to Vertical Integration business handling exceptions.
+Destination Office booking Indicator.docx
+SDG
+See Also
+FAQ for DOS Manual : 16.0.0 Booking Indicators : 16.2.0 Procedure for
+16.2.4 Future Contract
+See Also
+Future Contract
+·Future Contract is used when the booking is for a period in the future, that the current contract does not cover any more.
+·The hotel must agree to give contracted rates, whatever they may be in the new contract.
+·As soon as the contracted rates have been input to the system, the rates must be updated, and the indicator removed.
+·Pending tick will need to be marked as ‘No’.
+In order to mark a booking ‘’Confirmed – Future Contract’ it is not enough to just select the indicator and mark the booking confirmed, as usual. The system will not let you do it, as the Confirmed Price fields are empty (and must be).
+Select your booking form
+Go to Change Booking Status;
+Select Mark Selected HTL/OFerry/OTrain Confirmed (Future Contract);
+The system will ask you for a booking number;
+The final status will be Confirmed – Future Contract.
+In order to find all bookings marked with Future Contract indicator, go to ACC Booking.
+It is possible again to see the result per Country & City.
+In case the rates are updated in QUOS, it is possible to remove the indicator and take the rates from QUOS for all marked bookings at once.
+No need to click on "Get Booking Prices form QS" first as contracted rates will be taken to the booking form as soon as you click on "Mark Selected HTL/OFerry/OTrain From Future Contract To Confirmed" function.
+Also, the tour will then disappear from the Confirmed-Future Contract list.
+Whenever you have time, please go and check Confirmed - Future Contract groups for your destination using the view above, and if the contracts are now signed & rates input to the system, then please change the bookings to Confirmed.
+The list there should only show the bookings with the hotels with whom the contract is not signed yet and/or the contracted rates have not been input to the system yet.
+By Raili Tõniste // HRES Trainer
+FAQ for DOS Manual : 16.0.0 Booking Indicators : 16.2.0 Procedure for
+16.2.5 TRP not poss
+16.2.5 TRP not poss
+See Also
+New Booking Indicator TRP not poss is now available in DOS, including in the Search Tool if you wish to filter based on it.
+Process agreed between HRES & Sales Ops Managers
+HRES
+- Add Booking Indicator TRP not poss when not possible to confirm triple(s) – Whether because a hotel never ever has triple, or because not available at request stage
+- When a hotel never ever has triple, additionally add remark ‘TRP not poss ever’ in Internal Comments
+- Confirmed Triple rooms: expected standard is 3 real beds. In case a hotel can only confirm as twin+extra bed or double+extra bed, HRES to mention it in Internal Comments
+Sales Office
+- When see Booking Indicator TRP not poss, check Internal Comments   - If Internal Comments has the remark ‘TRP not poss ever’, Sales Offices NOT TO request triple(s) again when making a change of room compo   - If no such a remark in Internal Comments, SO can request to try triple(s) again
+FAQ for DOS Manual : 16.0.0 Booking Indicators : 16.2.0 Procedure for
+16.2.5 TRP not poss
+16.2.5 TRP not poss
+See Also
+New Booking Indicator TRP not poss is now available in DOS, including in the Search Tool if you wish to filter based on it.
+Process agreed between HRES & Sales Ops Managers
+HRES
+- Add Booking Indicator TRP not poss when not possible to confirm triple(s) – Whether because a hotel never ever has triple, or because not available at request stage
+- When a hotel never ever has triple, additionally add remark ‘TRP not poss ever’ in Internal Comments
+- Confirmed Triple rooms: expected standard is 3 real beds. In case a hotel can only confirm as twin+extra bed or double+extra bed, HRES to mention it in Internal Comments
+Sales Office
+- When see Booking Indicator TRP not poss, check Internal Comments   - If Internal Comments has the remark ‘TRP not poss ever’, Sales Offices NOT TO request triple(s) again when making a change of room compo   - If no such a remark in Internal Comments, SO can request to try triple(s) again
+FAQ for DOS Manual : 16.0.0 Booking Indicators : 16.2.0 Procedure for
+16.2.2 Partial Indicator
+See Also
+Partial Indicator
+·Partial indicator is used when the hotel has confirmed less rooms or nights than we have requested
+·When using the ‘Partial’ indicator, a new section will appear in the booking form, asking to update the ‘Confirmed rooms’
+·In case less nights are confirmed, the only way to update this, is to leave a clear remark in the ‘Internal Comments’.
+·Every partial booking has to have an alert for HPIC, to check up on the status of the missing rooms/nights.
+·Pending tick will need to be marked ‘Yes’ for partial bookings.
+As soon as ‘Partial’ indicator is selected in the booking form, click anywhere to have the ‘Confirmed rooms’ section appear:
+Update the number of rooms that the hotel has confirmed, including driver/courier rooms. Insert the room categories as well.
+Insert the alert for yourself, to check up on the missing rooms/nights:
+The date depends on the arrival date/situation.
+Set the alert only for yourself (sales does not need this).
+Select the ‘Alert type’ as ‘Other’.
+Write a message for yourself.
+To check up on the missing rooms or nights, you can send a ‘Partial Confirmation Email’ which is only possible, when the ‘Partial’ indicator is selected:
+FAQ for DOS Manual : 16.0.0 Booking Indicators : 16.2.0 Procedure for
+16.2.3 On Option Indicator
+See Also
+On Option Indicator
+·On option indicator is used for bookings that are being held on option by the hotel.
+·Every option booking comes with an option deadline.
+·Every option booking has to be followed up by HRES.
+·Every option booking and deadline needs to be communicated clearly to sales.
+·Easiest way to keep track is to set alerts for yourself and sales.
+·Every time the ‘On Option’ indicator is used, the alert must be set.
+·Pending tick will need to be marked as ‘No’ for on option bookings.
+The alert can be set in the ‘Hotel Alert’ section in the booking form.
+Leave a couple of buffer days before the real deadline.
+Mark the receiver both yourself AND sales, so they are immediately aware.
+Set the Alert type as ‘Option deadline’.
+In the ‘Message’ section, write down the exact option deadline date, so it is visible immediately to you and to sales.
+To follow  up with the hotel, there are several options:
+1.Reply to the latest email you had from the hotel. I.e. the one where you discussed the ‘on option’ confirmation. Ask them to either confirm or cancel, depending on the decision from sales.
+2.Send a ‘Reconfirmation Booking Email’ directly from the system:
+Feel free to change the title to include the word ‘Option’ – its is clearer for the hotel this way.
+Also feel free to change the text.
+As soon as the hotel confirms, remove the ‘On Option’ indicator, and the booking status will stay as ‘Confirmed’.
+In case you need to cancel the option, send a ‘Cancellation Email’ directly from the system.
+In case you need to find bookings that have been marked with the Option indicator, you can:
+1.use Search Tool and look for bookings on your name, marked with the ‘On Option’ indicator
+2.use ACC Booking, pick High/Low/Loc/WL/Pending
+Unfortunately it is again, not possible to sort by HPIC, but only by destination and city.
+By Raili Tõniste // HRES Trainer
+In case the hotel confirms the remaining rooms, remove the indicator. The ‘Confirmed rooms’ section will disappear and only the usual ‘Rooming’ section will remain.
+In case you wish to find all bookings marked ‘Confirmed – Partial’ from the system, then use Search Tool as described previously, or ACC Booking.
+Again, unfortunately it is not possible to sort by HPIC, but only by destination and city.
+By Raili Tõniste // HRES Trainer

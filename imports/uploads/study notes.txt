@@ -1,0 +1,63 @@
+DOS Manual
+12.0.0 Booking forms
+Booking forms
+Each supplier in a tour will have its own booking form, containing all the relevant information about the particular booking. Booking forms are created either by transferring tours from QUOS to DOS (done by Sales Assistant/PIC), or created by the Local PIC/Hotel PIC, if necessary.
+Opening
+To open a booking form from the All Tours By  Reference No view in Tumlare Operations, find your tour, and double click on the booking (service) you wish to open:
+A new tab will open with the booking form:
+Editing
+When the booking form is opened (by double clicking on the supplier name in the tour view), all fields are ‘locked’ (nothing can be edited).
+In order to edit/add information, either click on ‘Edit’ button on the Action Bar, or double click anywhere on the booking form. The fields have become editable when brackets appear:
+After editing is finished, click on ‘Save’ button on the Action Bar.
+Mandatory fields
+Some fields within the booking form are mandatory. These are marked with a red asterisk.
+Drop-down lists
+Some fields have a small triangle behind them (circled below). These contain drop-down lists with the alternatives that can be chosen for that field.
+A drop-down list is often connected to the Supplier Database, which means that only data that has been input in the Supplier Database can be selected.
+To see the alternatives, you can either:
+·Click on the triangle – a popup will appear
+·Place your mouse in the box (between the brackets) and press the enter key
+·Type the first couple of letters from the word you need
+Date fields
+Date fields are filled by day, month, year (ddmmyy).
+Example: 01.12.2021 should be entered as 011221 – no full stops, slashes or spaces in between. After saving, the date will appear as 01-Dec-2021.
+Time fields
+Time fields should be filled in by four digits.
+Example: 6 pm should be filled in as 1800 – no full stops, slashes or colons in between. After saving, the time will appear as 18:00.
+__________________________________________
+Difficult dates
+difficult dates that are present in Supplier Master Period are showing in different ways in the booking form depending on the service type:
+Difficult period setup at Destination or Supplier level
+Both
+Destination
+Supplier
+Warning Pop up message on edit/save
+Diff/Closed period info shown on the top of BF
+Diff/Closed period info shown on the top of BF
+Supplier type
+HTL
+always
+YES
+YES
+GUI
+always
+on first edit/save only
+on first edit/save only
+MTC
+on first edit/save only
+YES
+NO
+All other Supp types excl HTL, GUI, MTC
+on first edit/save only
+NO
+NO
+POP-UP:
+ON-SCREEN:
+-Sales have access to the following options in QUOS in which they can identify difficult periods and close periods for bookings in their tour before sending to DOS:
+-In DOS, Difficult Periods can be entered at a destination (city) level in the KT Master database: This will affect all bookings in that destination during the time period specified.
+-Difficult Periods can also be entered at a supplier level in the relevant database for that supplier:    This will affect all bookings for that supplier during the time period specified.
+-In DOS, any booking that falls within a difficult period (at destination or supplier level) will display a pop-up message when it is first saved: Only HTL and GUI bookings will continue to show this message on further edit/saves – other service types will not (this is different to what I stated in the meeting - apologies).If difficult periods have been entered at both destination and supplier level, then two messages will be displayed in turn.
+-In addition to the above, HTL, MTC and GUI bookings will display a message at the top of the booking form for difficult periods at destination level:
+(this message is no longer blinking and can be copied to be pasted to any other document)
+For difficult periods at supplier level, only HTL and GUI bookings will display this (not MTC).In both cases, the GUI bookings only appear to show this from the first edit/save made after the booking was created.
+See Also

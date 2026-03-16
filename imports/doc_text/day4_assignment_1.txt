@@ -1,0 +1,15 @@
+NS 2026 – March_HRES_Assignment DAY4_10Mar26_1
+1/Please find Your tour and assign all 5 hotel booking forms in Not Yet Booked status to Your name as Hotel PIC, ideally in one go :o). Please ignore Not Available booking forms, if any.
+XIT260000534 - Alejandra
+XIT260000535 - Fanny
+XIT260000178 - Christian
+Always screen your booking form before sending booking out to understand it first.
+Please send all the booking e-mails to testsupplier@kuonitumlare.com with copy to Yourself. Some hotels have this email address already pre-set, some not, so please don’t forget to change it ALWAYS.
+2/Send booking for a driver room to non-contracted TEST HTL. TEST HTL confirmed availability with following offer in red, which you accept. Please update booking form accordingly and change its status to confirmed. Please update prepayment alert with 3 days buffer to manage VCC prepayment in time.
+Offer from hotel: Single room for a driver for 800 DKK prpn incl breakfast. Booking no: KUO001. City tax to be paid on spot (40 DKK pppn). Free cxl deadline and full prepayment 3-days prior to arrival. Parking for the coach to be paid on spot (600 DKK pn).
+3/Send booking from allotment to PAR TEST MORTEN 1. reminding hotel that twins MUST have separated beds. Confirm fully from allotment.
+4/Send booking from/extra to allotment to MORTENS TEST HOTEL. Before sending please update Note for Supplier specifying portage in/out request as per SO’s instruction in Internal Comment. Hotel confirms, but for rooms extra to allotment we need to pay supplement of 20 EUR prpn, which you agree to accept. Also, portage in only costs half price of contracted portage in/out service. Please update Confirmed Price with these costs and change then booking to confirmed status.
+5/Send booking to BEATAK TEST HOTEL, contracted hotel, but no allotment. Hotel confirms on contracted rates with their booking number 1234, so change its booking to confirmed status.
+As a result, you should have 4 confirmed (Confirmed, Confirmed A, Confirmed V) bookings in your tour, fully updated, and one in pending status Not Yet Booked (MAXIM TEST HOTEL 3)
+6/Once done, please send me a note via Messaging (from your tour) that you finished your task and I can review it then.
+GOOD LUCK!

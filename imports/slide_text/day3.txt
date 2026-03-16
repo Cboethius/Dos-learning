@@ -1,0 +1,366 @@
+===== Slide 1 =====
+DOS Training
+New Starters: Hotel 
+R
+eser
+vation
+s
+Training by 
+Beata 
+Kufov
+á 
+Training DMC Europe
+March
+ 202
+6
+
+===== Slide 2 =====
+AGENDA
+DAY 2
+
+===== Slide 3 =====
+AGENDA
+DAY 2
+
+===== Slide 4 =====
+D
+ay 3
+ 
+ – Detailed agenda
+ 
+Tour Status (Tour Life Cycle) 
+2
+.3.0, 09.0.0 and subchapters
+KT Messaging 
+6.3.0, 6.3.2
+​
+-Navigation Pane, Action Bar and View Pane 
+10.01.0 and subchapters, 10.04.0, 10.05.0, 10.06.0
+-Alerts 
+& Manually Written Notes 
+10.02.0 and subchapters
+-
+Connections between KT Messaging and KT Operations (View Tour In, 
+Create a Note, 
+Correspondence History) 
+10.03.0 and subchapters
+, 23.5.17, 23.5.18
+KT Group Allotments
+ 
+6.5.10
+-Daily Allotments by Hotel/City
+-Group Allotment Report 
+-Allotment Settings
+-Auto-confirmation from allotment
+
+===== Slide 5 =====
+D
+ay 3 – Goals
+Understand different 
+tour stages 
+and main tasks for each stage
+Manage your messages in KT Messaging DB
+Learn differences between 
+text messages 
+and 
+alerts
+Comfortably navigate between KT Messaging and KT Operations
+Understand meaning of contracted allotments 
+Navigate in 
+KT Group Allotments DB
+Be aware of possible allotment settings
+
+===== Slide 6 =====
+Day 3 - Timing
+09:30-10:45 CET - Session 1
+Coffee break
+11:00-12:00 CET - Session 2
+Lunch break
+13:00-14:15 CET - Session 3
+Coffee break
+14:30-15:30 CET - Session 4
+Self study and assignment, to b
+e ready by Tuesday session
+New Starters-
+March_HRES_Assignment
+ DAY 3_09Mar26
+
+===== Slide 7 =====
+T
+our Life Cycle
+
+===== Slide 8 =====
+Allotment - key features
+Agreed in contract number of hotel rooms
+ 
+(guaranteed roomblock)
+ 
+reserved in advance for a Company (KT) throughout contracted period. 
+Negotiated rates 
+&
+ 
+conditions
+ 
+- 
+allot
+ment rooms are offered on special group rates and these rates must be granted by Hotel. Rates 
+as well as conditions 
+(e.g. complimentary policy, cancellation
+ 
+& 
+reduction policy, payment policy etc.) 
+may vary depending on the season, day of week or events affecting availability in a city etc.
+Release date (Cut-off 
+da
+te) 
+– 
+certain deadline (
+= release date) on which not utilized (
+unused) rooms are returned back to 
+hotel
+‘s
+ inventory
+Part of the contract 
+– 
+fundamental and the most valuable content of the contract
+
+===== Slide 9 =====
+KT Group Allotments
+
+===== Slide 10 =====
+KT Group Allotments - VIEWs 
+6.5.10
+Daily Allotment 
+B
+y Hotel
+V
+iew
+ shows allotments by hotel’s name. Available rooms are shown in the Balance
+                                                                               
+column. In case some allotment
+ rooms have 
+been 
+consumed
+, 
+by opening a twistie 
+you
+                                                                                                can 
+check which 
+tour 
+is using it, the 
+tour ref nu
+mber
+ 
+and no of rooms 
+is 
+displayed.
+D
+aily
+ Allotment 
+B
+y 
+City
+View shows allotments by city. Useful when 
+you want to check which hotel has
+                                                                 
+allotment available on 
+th
+e
+ particular date
+ and when Your booking is not in DOS                                                                                    
+(e.g. you need to check allotment for TDS or Atlas group).
+Release Fax By Date (
+Group Allotment Reports
+)
+Archive of all Group Allotment Reports sent automatically by DOS to hotels on allotment release date, sorted by date.
+Hotels Enabled for Auto-Allotment 
+& 
+HotelMap
+View of allotments enabled for the functionality. If it is disabled, hotel does not apper in this view at all.
+Show Rates 
+&
+ Tour Name
+Select
+ing an 
+allotment
+ date
+ 
+and 
+click
+ing on 
+Show Rates
+ 
+opens a new 
+window
+ 
+with the TWB
+ per person
+ rate
+. Selecting a consumed allotment and clicking on 
+Show Tour Name 
+opens a new 
+window
+ 
+with the T
+our name.
+
+===== Slide 11 =====
+Allotment Settings
+As default, all the allotments loaded into KT Group Allotments are availalbe and bookable by any Sales Office and for any Agent. Recently, based on Destinations request 
+in order to manage the usage of our precious allotments better
+, new functionality has been developed.
+Exclude
+We can now 
+Exclude
+ certain 
+Sales Offices 
+and/or 
+Agents
+ in Allotment. 
+It means it will not be possible to confirm (both manually and automatically) bookings from excluded offices/agents from allotment, which will be „invisible“ for these from a booking form.                                                               
+It is to be set individually per hotel and date, responsibility lies on Destinations.                
+Exclusion can be cleared any time.
+
+===== Slide 12 =====
+Allotment Settings 
+Impact on restriction in a hotel booking
+Restricted allotments don‘t appear in                                               view for bookings of tours where SO and/or Agent is restricted. 
+If you select „
+Yes
+“ in                                                       and then try to Confirm the booking, you get following warning:
+Who can restrict Sales Offices 
+& Agent
+s?
+Destination Offices‘s General Managers, Country Managers, together with their Procurement 
+&
+ HRES Manager, decide which Sales Offices 
+& Agent
+s to restrict for which hotel and which allotment dates.
+HRES Managers then set restrictions in Group Allotments DB accordingly.
+
+===== Slide 13 =====
+Automated Confirmation from Allotment
+Last year the new functionality - Auto-Confirmation from Allotment - was developed and it got very much enhanced lately allowing to define markets and tour types enabled.  
+Auto Confirm 
+It is to be set individually 
+Hotel per Hotel and Allotment Date per Date
+, responsibility lies on Destinations.     
+Functionality can be disabled any time                                                                                                                                                      by setting Auto Confirm“
+No
+“.       
+There are 
+two automation Triggers 
+for the functionality – once at GOH, and again at MAT, i.e. auto-confirmation happens within a few seconds/minute when a new tour gets GOH in DOS and then when its status changes to MAT.
+For Hotels with „
+Always Inform
+“ set in Hotel Master – booking email (from allotment) goes out automatically to hotel.
+Booking Indicator 
+Auto
+ is added to the booking automatically (filterable in Search Tool).
+
+===== Slide 14 =====
+Automated Confirmation from Allotment - setting
+As default
+, all the allotments loaded into KT Group Allotments are 
+Disabled from Auto-Confirmation from Allotment
+.
+Functionality can be set by 
+Tour Type 
+e.g. automate for Ad-hocs but not for series or vice versa.
+It can be also set by 
+Market
+, e.g. automate for some Markets and not for the others.
+If you wish to restrict automation for some Sales Offices and/or Tour Types, select allotment dates in KT Group Allotments DB you want to restrict and use 
+Update Market Details 
+from the action bar. All existing Sales Offices 
+& 
+Tour Types apper and You need to 
+remove the ones you want to restrict
+.
+!TIP! 
+To restrict confirming a SO automatically from allotment 
+
+ Use 
+Update Market Detail
+!TIP! 
+To restrict confirming a SO automatically
+ & manually
+ from allotment 
+
+ Use 
+Mark Exclude Sales Office in 
+Allotm
+.
+
+===== Slide 15 =====
+Automated Confirmation from Allotment – elibile bookings
+Eligible bookings are:
+Bookings in Booking Status 
+Not Yet Booked
+Bookings for room categories linked to 
+Tumlare Name
+: 
+STD
+-TWB,
+ 
+STD
+-SWB, 
+STD
+-TSU, 
+STD
+-DBL
+. E.g. No t
+riple
+ rooms
+ included, no SUP-TWB rooms etc. 
+Bookings when 
+there
+ ar
+e 
+enough rooms in allotment 
+to confirm 
+entire 
+b
+ooking
+No automation 
+for 
+Tour Categories
+: 
+F
+AM
+, 
+MCE
+, 
+STF
+No 
+automation
+ in case of 
+two
+ or more hotel
+ booking forms 
+are created 
+for the 
+same city 
+and date
+. 
+Series Bookings 
+f
+or Hotels with „
+Always Inform
+“ setting in Hotel Master 
+are sent one by one, at the moment  functionality 
+does not work with Consolidated Series Booking Emails.
+In case an actual H
+otel PIC 
+is not defined 
+in 
+a hotel booking, the 
+name and email address 
+that the booking email will be sent out is the 
+generic
+ 
+one
+ 
+as per 
+KT Masters
+ e.g.

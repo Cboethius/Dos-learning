@@ -1,0 +1,42 @@
+{
+  "dayId": "day1",
+  "description": "Chapter map for cutting per-topic clips for Day 1.",
+  "rawDir": "./assets/videos/raw",
+  "clipsDir": "./assets/videos/clips/day1",
+  "topics": [
+    {
+      "topicId": "intro_dos_databases",
+      "clipFilename": "intro_dos_databases.mp4",
+      "sources": [
+        {
+          "rawFilename": "New Starters DOS training OPS and HRES - DAY 1-20260305_110929-Meeting Recording.mp4",
+          "start": "00:00:00",
+          "end": "00:00:00"
+        }
+      ]
+    },
+    {
+      "topicId": "business_introduction",
+      "clipFilename": "business_introduction.mp4",
+      "sources": [
+        {
+          "rawFilename": "New Starters DOS training OPS and HRES - DAY 1-20260305_131113-Meeting Recording.mp4",
+          "start": "00:00:00",
+          "end": "00:00:00"
+        }
+      ]
+    },
+    {
+      "topicId": "kt_operations_navigation",
+      "clipFilename": "kt_operations_navigation.mp4",
+      "sources": [
+        {
+          "rawFilename": "New Starters DOS training OPS and HRES - DAY 1-20260305_150437-Meeting Recording.mp4",
+          "start": "00:00:00",
+          "end": "00:00:00"
+        }
+      ]
+    }
+  ]
+}
+

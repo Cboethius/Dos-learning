@@ -1,0 +1,989 @@
+===== Slide 1 =====
+DOS Training
+New Starters: Hotel 
+R
+eser
+vation
+s
+Training by 
+Beata 
+Kufov
+á 
+Training DMC Europe
+March
+ 202
+6
+
+===== Slide 2 =====
+AGENDA
+DAY 2
+
+===== Slide 3 =====
+AGENDA
+DAY 2
+
+===== Slide 4 =====
+D
+ay 6
+ 
+ – Detailed agenda
+ 
+Hotel Booking Form Revision 
+12.04.0
+-Booking Details – non-editable data coming from Hotel Master, saving attachments 
+12.04.1
+-Hotel Confirmation Deadline 
+12.04.22
+-Local Tour Operator (e.g. Hotelbeds) 
+12.04.13
+-Service Text 
+12.04.15
+Other Revisions
+-Useful functionalities hidden under 
+Others 
+button on Action Bar over View Pane
+-Booking Indicators Future Contract, On Option and Partial 
+16.2.0 and its subchapters
+-ACC Bookings views 
+23.6.01
+
+===== Slide 5 =====
+D
+ay 6
+ 
+ – Detailed agenda
+ 
+KT Hotel Master 
+06.5.2, 12.04.20
+-Meal/Rooming/Period
+-Basic Info 
+& Info 
+coming from contract
+-Dos Parameters 
+& Text fields
+-A
+utomated
+ functions 
+set in Hotel Master
+Master 
+& 
+S
+eries operation 
+-Definition of Master Tour/Series
+ 
+Baby tours
+ 
+23.0.0, 23.1.0 and subchapters
+-View Series Tours vs View Series bookings 
+23.5.0, 23.5.01
+, 
+23.5.02
+ 
+-Requirements in a Master Tour: Itinerary, Conditions Sheet, Hotel list, Quotation 
+23.2.0 and subchapters
+-Booking
+/Cancelling
+ by 
+Series C
+onsolidated
+ 
+E
+mail 
+23.3.0, 23.3.1
+, 
+23.3.3, 23.6.0
+-Checking/Blocking Allotment 
+A
+cross Series 
+23.4.0 and subchapters, 23.3.2, 15.3.0
+-Confirming 
+B
+ookings
+ 
+A
+cross Series 
+23.6.01, 15.4.0
+-
+Series Tools
+ 
+23.5.0 and subchapters
+
+===== Slide 6 =====
+VIEWS of Hotel Master
+By Supplier Name, Suppliers 
+& B
+y Supplier City
+3 basic views listing Hotels alphabetically OR by country 
+&
+ city OR by country code. Each of these views has slightly different Action Bar so if you don‘t find requested functionality under one view, check the others.
+By Procurement Manager
+View of Hotels with Procurement Manager assigned.                                                                                                                                    	icon indicates Contracted 
+Yes 
+setting.                                                                            
+By Official Rating
+View of Hotels sorted by 
+*****
+ rating inserted in Supplier file. If no star rating inserted, then Hotel is listed as Not Graded. Rating is visible for SO when quoting.
+By Products and By Periods 
+View of Products (Rooming, Meal) and Periods, per country
+ &
+ city, where you can Archive „child“ documents.
+
+===== Slide 7 =====
+VIEWS from Hotel Master
+View Contracts
+ 
+– available on the Action Bar in By Supplier Name OR By Supplier City views    
+Brings 
+You
+ to 
+Supplier Contract Tracker 
+where contract for relevant period can be selected and viewed. 
+View Prices using SDB Search
+ 
+– available under Supplier Details in Suppliers view or under Tools in By Supplier City
+Shows view of 
+QUOS
+ about how current and future rates are loaded, both Actual and Estimated.  
+!TIP!
+ If you pl
+ace your cursor on
+ a
+ 
+rate you can recognize if the 
+rate
+ in 
+QUOS
+ is loaded „
+From Supplier Extranet
+“, 
+means 
+actual 
+rate
+ is a
+vailable in QUOS
+ and ready to be used to confirm bookings on 
+Quos Contracted
+. Or if it‘s automatically generated 
+„E
+stimated Price
+“ 
+to be used for quotations only.
+
+===== Slide 8 =====
+Hotel Master – Supplier info
+New Supplier creation             
+Add Hotel 
+button, available from the Action Bar, opens a new, empty Supplier form which needs to be filled in when creating a new Supplier file. Fields with red asterix
+*
+ are mandatory ones, some fields have default setting which can be changed. Rooming and Meal must be added too.
+Supplier Names
+Supplier Name 
+– full offical international name of the Hotel used and visible in 
+external
+ communiction – in correspondence, on vouchers, in itineraries, in Partners etc.
+Short Name 
+– our KT 
+internal
+ name of the Hotel used in DOS databases, QUOS and BIS. Should help to easy recognize the Hotel and may give us additional info to identify it, like e.g. former name of the Hotel (ex. Hotel ABC), currency it works with (if exceptional) etc. Should not start with a word „
+Hotel
+“. 
+!ATTENTION! 
+Every 
+name change 
+must be 
+Synchronized
+ across the DBS by clicking on all 3 Sync buttons under 
+Tools.
+Tier 3 Supplier
+Should 
+be updated with 
+Contracted „
+No“
+ 
+and 
+Tier 3 „
+Y“
+						
+	 (this Tier Y 3 info is non editable and comes automatically                                                                                                       from SuppExtranet once Tier 3 „contract“ is loaded).
+
+===== Slide 9 =====
+Hotel Master – Info coming from the contract
+Complimentary policy
+It is coming from SuppExtranet and contract loading.
+!ATTENTION!
+ 
+It is not limited to contract validity period so in case of a change in contracted free policy, this change (=new policy) should be inserted only on the date it gets valid so that it‘s applicable from the day onwards. 
+If contract gets terminated and contracted free policy is not valid any longer, it should be then deleted from Hotel Master – Complimentary Policy, otherwise DOS still considers it in Booking Cost Calculation.
+City tax 
+It is coming 
+from SuppExtranet and contract loading.
+!PITY!
+ 
+This section is non-editable in Hotel Master that‘s why non-contracted hotels can not have city tax defined.  
+It has 
+validity period 
+so in case of a city tax change from one period to another, it shows in our bookings correctly.
+
+===== Slide 10 =====
+Functionalities based on Hotel Master setting
+Phone Number                                                                                                                                                  
+registered in 
+Phone 
+field under DOS Parameters should be reachable 24/7 and set on 
+Display in ITI „
+Yes“
+, 
+which is default setting. 
+!IMPORTANT! 
+This is 
+crucial to have it correct 
+as it‘s 
+the number TL or CS calls 
+to contact the Supplier.
+Voucher Required 
+„
+Yes
+“ 
+setting makes sure necessary                                                                                                                            vouchers are created by Operation teams when using                                                                                                                             
+Generate All Vouchers – Segment With Supplier Voucher Required YES
+                                                                                                                                                
+Rates visibility in correspondence (
+&Par
+t
+ners
+)
+ 
+Show QUOS rates 
+in Supplier Correspondence
+ 
+(
+&Par
+t
+ners
+) 
+                                                                                                                                                                                                                  
+ 
+„
+Yes
+“ - 
+QS contracted price
+s are 
+visible when sending out emails to 
+S
+uppl
+ier. 
+“
+No
+” – not visible.
+ Default is 
+“
+No
+”
+.
+Show DOS Special rates in Supplier Correspondence
+ 
+(
+&Par
+t
+ners
+)                                                                                              
+“
+Yes
+”
+ - 
+DOS special price
+s are 
+visible when sending out emails to 
+S
+uppl
+ier. 
+“
+No
+” – not visible.
+ Default is 
+“
+Yes
+”
+.
+
+===== Slide 11 =====
+Functionalities based on Hotel Master setting
+Group Allotment Communication Mode 
+Inform Only on Relase 
+                                                                                                             
+                                                                 Email correspondence is sent to Hotel automatically by DOS only on allotment release day in the form of Group Allotment Report. This is default setting.  
+Always Inform                                                                                                                                                                                    
+Email correspondence is sent to Hotel immediately at the time of booking, changing or cancelling from allotment. 
+!NEW! 
+Cancellation Deadline
+This deadline is to be informed as 
+Free Cancellation Deadline 
+to Clients booking from our allotments via 
+Hotel Map
+. 
+System can work with one deadline per Hotel only. Default setting is 30.
+If contracted cancellation deadline with Hotel varies per season, 
+the longest seasonal one should be used
+, but not the one for fair dates, e.g.:
+							  
+Hotel Master should be then updated                                                                                                                                                                                                                                                                                               
+.
+                                                                                                                                             with 
+42 Days
+.
+
+===== Slide 12 =====
+Symbols and alerts based on Hotel Master setting
+DOS Symbols in KT Operations based on Hotel Master Setting
+Payment Method 
+             
+if Prepayment VCC/Prepayment Bank Transfer is selected
+Reconfirmation Email
+          
+if Auto-Reconfirmation Email is enabled
+P
+orter/Bathub Available 
+„
+No
+“ 
+disables
+ saving of a booking form with 
+Portage Service Required 
+OR 
+Bathtub „Yes“
+.
+
+===== Slide 13 =====
+TEXTs defined in Hotel Master
+Itinerary Text 
+- 
+this
+ text will be automatically visible
+ below Hotel‘s details 
+on 
+all itineraries 
+in DOS and in Partners. 
+e.g. 
+WHEN PORTERAGE IS INCLUDED, THE SERVICE IS AVAILABLE FROM/TO STATION TILL THE ROOM. EACH LUGGAGE MUST HAVE A NAME TAG ATTACHED
+ or
+ 
+LI
+MITED
+ FREE 
+COACH PARKING AVAILABLE ON SITE, FIRST COME FIRST SERV
+E.
+Cancellation Text
+ 
+- 
+this
+ text will be automatically 
+added 
+to 
+all 
+cancellation emails 
+that will go out for this 
+Hotel
+, both sent automatically (if set on Direct Cancellation) or manually. e.g. 
+PLEASE NOTE THAT THERE IS NO NEED TO REPLY TO OUR CANCELLATION MAILS, UNLESS THERE IS A PROBLEM
+.
+Booking Text 
+-
+ 
+appear
+s
+ in 
+all Booking 
+E
+mails, 
+Change
+ Emails, 
+Reconfirmation
+ Emails
+, incl Consolidated Emails, sent to the Supplier. e.g.
+ 
+PLEASE 
+DON‘T ASSIGN ATTIC ROOMS TO OUR CLIENTS.
+!IMPORTANT! 
+Texts defined in Supplier Master have to be 
+relevant and valid for all our bookings
+. If not, then requested  info should be added into booking form into Note For Supplier (Booking) and/or Service Text
+ (Itinerary).
+
+===== Slide 14 =====
+Automated Booking Email
+“
+Yes
+”
+ on 
+Automated Supplier Email
+ 
+a
+llows DOS to s
+end out automatic booking email to the supplier as soon as
+ a 
+tour 
+gets
+ GOH in DOS and if it is an ad-hoc tour
+. 
+“
+No
+” indicates that the function 
+is disabled. 
+It
+‘s aplicable for: 
+HOTEL
+ 
+Suppliers – 
+ADH
+ tours only 
+excluding
+ tours in 
+MCE, STF and FAM categories 
+– status 
+GOH
+                                                                                                                                                                           
+(on the contrary with Land Suppliers – SERies tours only – status MAT)          
+Booking 
+is sent out only 
+if there is:
+QUOS Contracted Actual
+ rate available for a service (rate doesn‘t need to be pulled in a BF, enough it‘s in QUOS)
+DOS Special 
+rate inserted for a service into a booking form      
+Booking 
+is not sent out 
+if there is:
+QUOS Estimated 
+rate only (info is shown in QUOS Remark in a booking form automatically)
+QUOS Edited 
+rate only (info is shown in Internal Comments and is transferred from the Edited remark in QUOS)
+NO 
+rate 
+available for a service selected in a booking 
+In case 
+HPIC name is not defined in the booking, booking e-mail will go out with generic HPIC name/email.
+!TIP! 
+Functionality 
+does not work with allotments and needs actual rate 
+so should be considered for 
+non-allotment
+ but 
+contracted Hotels.
+
+===== Slide 15 =====
+Automated Reconfirmation Email 
+& Direct Cancellation
+Automated Reconfirmation Email
+Check 
+off 
+“
+Enabled
+”
+ on 
+Reconfirmation Email 
+triggers a
+utomat
+ic                                                                                          
+reconfirmation email to be sent
+ out. 
+         
+Reconfirmation Emails
+ for 
+Hotels
+ 
+are sent 
+20 days prior to the service                                                                                                         
+start date around 
+6:00 AM
+ CET. For 
+O-FRY
+ it is 
+7 days prior to the service
+.                                                                                                                                                      
+(on the contrary with Land Suppliers, here sending is set to 3 days prior to the service) 
+Reconfirmation Emails include following 
+two texts
+: 
+- 
+As we have a service with you coming up, this is a gentle reminder that the content of the service are as belo
+w
+:
+- 
+There is no need to reply to this e-mail if everything is in order.
+It is possible to 
+disable
+ auto-reconfirmation sending on a booking level:
+Reconfirmation
+ Emails
+ are sent out only for 
+booking
+s in 
+either “
+Confirmed
+” or 
+“(Changed) Confirmed
+”
+ status.
+ 
+The symbol       in KT Operations indicates that 
+auto-reconfirmation 
+functionality is enabled: 
+Direct Cancellation 
+	
+If marked as 
+„
+Yes
+“, cancellation e-mail is sent out 
+automatically by the system when tour 
+status gets changed to c
+ancel
+l
+ed
+ and in 
+case it is not a 
+D
+ifficult 
+P
+eriod
+ level A
+ defined in the system.
+ 
+“
+No
+” indicates that the function 
+is disabled. 
+!TIP!
+ Functionality should be considered for 
+hardly re-usable Hotels
+.
+
+===== Slide 16 =====
+Master
+ Tour (MST) and Series Tours (SER) concept
+Master Tour (Tour Type: MST)
+ 
+23.0.0, 23.1.1, 23.2.0 
+& subchapters
+is a 
+parental 
+document 
+of the Series Baby Tours 
+serves as a 
+template
+ or 
+pattern
+ for the whole Series 
+is 
+created by SO
+ first in QUOS (at quotation stage) and only then transferred to DOS
+can be searched in 
+My Masters 
+view 
+by 
+its unique Master Reference No
+, 
+Tour Name
+ or PIC.
+ 
+it is 
+not an
+ 
+actual tour 
+and all 
+its 
+booking forms need to be 
+kept 
+in
+ 
+Not Yet Booked 
+status
+allows us to 
+cop
+y all
+ 
+of its schedule with 
+service
+ bookings 
+and 
+itinerary texts 
+to 
+actual Series Tours
+acts as a tool to perform many different “
+A
+cross 
+S
+eries
+”
+ 
+actions 
+Baby Tour(s) (Tour Type: SER)
+ 
+23.1.0
+actual 
+Series Tour(s) 
+created 
+by SO directly in DOS, 
+from a Master Tour
+program
+ of every baby tour from one series is 
+the same
+, it‘s 
+replicated from the Master Tour
+, just dates are different
+ 
+each has its own
+ 
+unique
+ 
+Tour R
+eference 
+N
+o
+ and can
+ 
+be worked on individually, just like an
+ 
+adhoc
+ tour
+f
+unctionality from 
+Reference No. 
+views - 
+Others–Tour-Jump to MST Tour-Optimised 
+enables easy access from a single Series Tour to relevant parental Master Tour
+
+===== Slide 17 =====
+Master
+ Tour (MST) and Series Tours (SER) concept
+Master 
+& Series Tours
+Sales office creates Master Tour as well as Baby Tours, including service booking forms and itinerary texts. Hotel booking forms are usually copied across to actual 
+Series Tours 
+immediately, for HRES to proceed with
+ hotel
+ bookings
+ asap
+ upon GOH
+ (SLAs for series confirmation – 2 weeks). 
+Land booking forms and itinerary texts are first checked and updated
+ under Master Tour
+ by OPS Teams – this process is called Master check
+ (SLAs for master check – 10 working days). 
+Once 
+Master check gets 
+completed, SO 
+is informed about and 
+copies updated land service bookings and itinerary texts 
+from a Master Tour 
+across series
+ to all the Series Tours, 
+for OPS to
+ be ready to be b
+ook
+ed
+. Critical or 
+must to have
+ land services 
+are sometimes 
+booked 
+on GOH stage and all the other
+s 
+upon MAT.  
+Series Tools 
+23.5.0
+These h
+ave
+ been developed to simplify and increase efficiency of series tour handling. Instead of proceeding with the very same 
+action or 
+update multiple times for each and every baby tour of the series, it can be done just once from a Master Tour, by using one of the Series Tools functionalities.
+View Series Tours 
+– lists all the series tours created from one Master 
+23.5.02 
+View Series Bookings 
+– lists all the series bookings created from one Master belonging to one Supplier 
+23.5.01
+
+===== Slide 18 =====
+Series Consolidated Email 
+23.3.0
+The 
+most important function
+ility
+ of the whole Master–
+B
+aby 
+T
+our
+s
+ concept is the 
+Series C
+onsolidated
+ 
+Em
+ail
+ that enables us 
+to send 
+one 
+new 
+booking/availability check/cancellation 
+for the 
+whole series
+ by one email 
+instead of sending 
+these for 
+each and every 
+tour 
+separately. 
+Series Consolidated Booking Email 
+23.3.1
+L
+ist
+s 
+all the 
+Not Yet Booked 
+bookings from one series 
+requesting the 
+hotel
+ 
+into one e-mail
+, including Ref. No, dates, roomblock needed and other details. Once sent, it‘s saved 
+under the last booking form of the segment
+ of the Master Tour. After e-mail sending booking under Master Tour stays in 
+Not Yet Booked
+ status but hotel bookings status in baby tours changes to 
+Booking Email Sent
+.
+Series Consolidated Availability Check Email 
+23.3.2
+It 
+may be handy to 
+use when availability needs to be checked quickly, 
+however 
+there are no reference numbers mentioned
+ there, 
+bookings are listed only as dates
+ showing allotment availability, if applicable. Functionality 
+does not block allotment 
+either. 
+Therefore, this email can sometimes be
+ just
+ created (no need to send it) for the purpose of checking allotment.
+ If Series Consolidated Availability Check Email is sent to hotel and hotel advises that bookings can be confirmed, 
+it is 
+important to share with hotel 
+reference numbers 
+of 
+these 
+tours and also block allotment, if relevant. After e-mail sending hotel bookings status in baby tour does not change.
+Series Consolidated Cancellation Email 
+23.3.3
+Status Report 
+23.3.4
+
+===== Slide 19 =====
+Allotments 
+Across Series 
+23.4.0
+Allotment 
+for a particular hotel 
+can be checked and blocked for all groups
+ 
+in the series 
+in one go.
+Check Allotment 
+23.4.1
+- Allotments-
+Confirm Booking using Allotment 
+a
+cross Series
+.
+ 
+This 
+action 
+does not block any allotment yet
+ and can be exited without updating. It 
+give
+s us
+ an overview of
+ how many allotment rooms are avaialble for the given hotel and all the 
+Not Yet Booked 
+series dates. 
+- 
+The second way of checking allotment is by creating 
+Series Consolidated Availability Check Email
+, as there is no need to send it out, just to view and see 
+allotment situation 
+for the given hotel and all the 
+Not Yet Booked
+ series dates. 
+ 
+Block Allotment/Book from Allotment
+ 
+23.4.2
+By using
+ 
+Allotments-
+Confirm Booking using Allotment 
+a
+cross Series
+ 
+and clicking on 
+Update Booking
+, 
+DOS checks cost and if rates are availalbe in QUOS, relevant allotments get blocked and hotel bookings status in baby tours changes to 
+Confirmed
+, 
+Confirmed V
+* or Booking Email Sent (as all 
+Not Yet Booked
+ bookings from the series are included in the email, not only the ones having full of partial allotment available). In case of allotment communication mode 
+Always Inform 
+- 
+Series Consolidated Booking Email 
+gets created to be sent out to hotel specifying how many allotment rooms are to be consumed for each night.
+
+===== Slide 20 =====
+S
+eries
+ 
+T
+ools
+ – Generate
+Series Tools – GENERATE
+Generate Hotel Booking Chart 
+23.5.14
+-     Gives 
+a handy 
+overview of the booking situation
+ for Hotels for 
+a given series
+User-friendly excel chart lists 
+all the confirmed 
+& pending 
+hotel 
+bookings from 
+the 
+series
+Pending booki
+ngs (
+Not Yet Booked
+, 
+Booking Email Sent 
+etc. statuses) are marked automatically 
+in orange
+Bookings in 
+Cancelled
+, 
+To be Cancelled
+,
+ 
+Not Available
+ 
+and 
+Fully Booked 
+statuses are not 
+shown.
+Includes Not
+e For Supplier, if any inserted in the booking form
+Includes Partial Rooming								                                       if Confirmed-Partial
+Inclu
+des Twin pp rate 									                   for each night
+
+===== Slide 21 =====
+S
+eries
+ 
+T
+ools
+ - Update
+Series Tools - UPDATE 
+ACROSS SERIES
+: 
+Update Booking 
+Across Series
+ 
+23.5.07
+Update QS Price 
+Across Series
+ 
+23.5.09
+ 
+Update Cost Price 
+Across Series 
+23.5.08
+ 
+Update Renego Compli Policy 
+Across Series
+ 
+23.5.10
+Update Hotel PIC 
+Across Series 
+23.5.21
+Update Meal 
+Across Series 
+23.5.11
+ 
+Update Alert Deadline 
+Across Series 
+23.5.12
+ 
+Update Room Type Across Series 
+23.5.22
+Not existing at the moment
+: Update City Tax payment method across series, Update Renegotiated Rates across series, Update OB Reason across series
+
+===== Slide 22 =====
+S
+eries
+ 
+T
+ools
+ – Update Booking 
+Across Series
+Update Booking 
+Across Series
+ 
+23.5.07 
+Enables to update 
+Note For Supplier, Internal Comments, Booking Number, Pending Operations Tick, Service Text, for Hotels also Driver/Courier rooms, Check in/out times and Booking indicators. 
+There are 
+3 options to select when setting update of Note For Supplier
+/
+Internal Comment, Booking Indicator and Service Text.
+ADD
+ – adds text from Master Tour booking form to the text already exisisting in tours‘ booking forms (does not consider text in the Helper)
+REPLACE
+ – replaces text in tours‘ booking forms by the text in the Helper (does not consider text in Master Tour booking form)
+KEEP
+ – no change in tours‘ booking forms, keeps original texts there, this is default setting
+This setting can be selected indivudally booking by booking, or in the upper header to apply for all.
+
+===== Slide 23 =====
+S
+eries
+ 
+T
+ools
+ – Copy, Delete, Change, Create Series Note
+Series Tools - COPY 
+& DELETE 
+SERVICES 
+ACROSS SERIES 
+Copy Services 
+Across Series 
+23.5.04
+Delete Selected Service(s) 
+Across Series 
+23.5.06
+Copy Deviator Services 
+Across Series 
+23.5.05
+Series Tools – CHANGE 
+23.5.21 
+Change Hotel PIC (changes HPIC in a Master tour only) 							               then Update Hotel PIC 
+Across Series
+Series Tools – CREATE SERIES NOTE 
+23.5.17
+Same functionality as from Master Tour Document 							   or any Master Tour Booking Form.
+Note is linked link to the relevant Master Tour Ref No,                                                                                                                          it can also be linked to any series tours‘ reference numbers 						         available from the drop down list.

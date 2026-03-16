@@ -1,0 +1,12 @@
+{
+  "days": [
+    {
+      "id": "day2",
+      "title": "Day 2",
+      "summary": "Hotel Booking Form training with gated quizzes (test application).",
+      "topicCount": 3,
+      "contentPath": "./content/day2.json"
+    }
+  ]
+}
+

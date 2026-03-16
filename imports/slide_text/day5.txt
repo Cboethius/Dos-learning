@@ -1,0 +1,63 @@
+===== Slide 1 =====
+DOS Training
+New Starters: Hotel 
+R
+eser
+vation
+s
+Training by 
+Beata 
+Kufov
+á 
+Training DMC Europe
+March 2026
+
+===== Slide 2 =====
+AGENDA
+DAY 2
+
+===== Slide 3 =====
+AGENDA
+DAY 2
+
+===== Slide 4 =====
+D
+ay 5 – Detailed agenda 1
+Single tour operation 
+Advanced
+-
+Confirmed Price update revision
+-Hotel Alerts revision
+-
+Free policy (from contract and manual) 
+12.04.18
+-Show Booking Cost Calculation 
+12.04.8
+	
+-
+Changes (pax/date/rooming) 
+17.2.0
+​, 18.2.0
+                                                                                                                                                              
+-
+Pax/Date Change for allotment bookings from outside of the Booking Form
+-Booking Additional Services (meeting room, bottle of water, etc)
+ 
+13.03.0
+-Booking Finalization and RL sending (Preliminary RL, Final RL) 
+19.2.0
+-Cancelling from and extra to Allotment 
+13.0.5, 15.3.2
+​
+ 
+-To be cancelled status, space reusage
+
+===== Slide 5 =====
+D
+ay 5 – Goals
+Update free policy and city tax manually (for non-contracted hotel)
+Practice DOS Special price update
+Execute Pax Change alert in Messaging and send out pax changes automatically and manually
+Cancel booking from and outside of allotments 
+Review booking life cycle
+Review functionality under Others (inside of BF)

@@ -1,0 +1,515 @@
+===== Slide 1 =====
+DOS Training
+New Starters: Hotel 
+R
+eser
+vation
+s
+Training by 
+Beata 
+Kufov
+á 
+Training DMC Europe
+March 2026
+
+===== Slide 2 =====
+AGENDA
+DAY 2
+
+===== Slide 3 =====
+AGENDA
+DAY 2
+
+===== Slide 4 =====
+D
+ay
+ 
+2 – Detailed agenda
+ 1
+ 
+KT Operations 
+– View Pane 
+08.0.0
+-
+Documents in DOS (Tour doc, Segment doc, Tour Attachments) 
+8.1.0, 8.1.1., 8.2.0, 8.3.0, 8.3.1, 8.3.2, 8.3.3, 8.3.4
+-Booking Forms
+ & ITI Texts
+ 
+12.0.0 and its subchapters, 19.6.0
+-
+Booking C
+orrespondence
+, Vouchers
+ 
+13.0.0 and its subchapters, 19.4.0
+KT Operations – Navigation Pane and Views designated for HRES 
+7.1.2
+-
+Reference No.(Hotels Only)
+-My Masters
+-ACC Booking
+-Cancelled Tours (Hotel Only)
+-Deleted
+KT Master: 
+City codes, Difficult dates
+ 
+06.5.3
+
+===== Slide 5 =====
+D
+ay
+ 
+2 – Detailed agenda 2
+Hotel Booking Form
+ 
+– OUTSIDE  
+-Basic Booking Statuses (manual vs. automatic, final vs pending) 
+15.0.0, 15.1.0
+-Booking Indicators 
+16.0.0, 16.1.0, 16.2.0, 16.2.2, 16.2.3, 16.2.4, 16.2.5
+-Symbols in DOS 
+2.4.0
+Hotel Booking Form 
+Basics - INSIDE
+ 
+12.02.2
+-
+Top Part 
+12.04.0, 12.04.3
+-Booking Details 
+12.03.0, 12.04.1
+-Deviator 
+13.10.0
+​
+-Rooms 
+12.04.4	
+-Hotel Alert Section (why and when to set alerts) 
+12.04.5, 4.3.7
+-City Tax Information (from contract and manual) 
+12.04.7
+-Target Price vs. Confirmed Price 
+12.04.6, 12.04.8, 12.04.9
+-Meals 
+12.04.14
+
+===== Slide 6 =====
+D
+ay 2 – Goals
+Navigate in DOS comfortably
+, taking advantage of hotels only views.
+Understand various booking statuses, distiguish 
+tour status 
+and 
+booking status
+Know where to find explanation on 
+DOS Symbols 
+and 
+Booking Indicators
+Learn difference between 
+Note for Supplier 
+and 
+Internal Comment
+Learn difference between 
+Target Price 
+and 
+Confirmed Price
+Realize difference between 
+Per Person rate 
+(pp) and 
+Per Group rate 
+(pg)
+Learn where to update 
+rooms
+ information, distiguish room type and room category
+Learn where to update 
+meals
+ information (breakfast, dinner DP, FP)
+Learn where to update 
+portage
+ information
+
+===== Slide 7 =====
+Day 2 - Timing
+09:30-10:45 CET - Session 1
+Coffee break
+11:00-12:00 CET - Session 2
+Lunch break
+13:00-14:15 - Session 3
+Coffee break
+14:30-15:30 - Session 4
+Self study and assignment, to be ready by tomorrow‘s session starting 9:30 CET
+New Starters-
+March_HRES_Assignment
+ DAY 2_06Mar26
+
+===== Slide 8 =====
+Difficult Periods
+Supplier‘s Difficult Period/Special Period coming from KT Hotel Master – Period
+-comes from hotel contract itself, is used also to alert about closed out/black out dates OR about specific conditions valid during certain periods, like minimum length of stay, obligatory dinner, renovation works, etc.
+City‘s Difficult Period/Special Period coming from KT Master – Difficult Period
+-comes from list of events or fairs considerably affecting hotel‘s availability/rates/conditions in a city/region created by Hotel Procurement. 
+There is a pop-up message displayed with difficult periods warnings on every save of the hotel booking form overlapping any Difficult Period.
+
+===== Slide 9 =====
+Hotel alerts 1 
+4.3.7
+1) 
+Option
+ and
+ Prepayment
+ 
+Deadlines
+–HRES will create a
+n alert 
+in 
+ALL
+ cases – 
+Option
+ 
+alerts 
+to be
+ directed to 
+Sales Assistant
+ and 
+Prepayment
+ alerts a
+lso
+ to 
+Hotel Booker.
+ 
+HRES is free to decide to set
+ to 
+Hotel Booker
+ also 
+Option
+ 
+alert type
+, but it’s not a must. 
+SO
+s
+ are responsible to handle deadlines
+ 
+and inform HRES
+ when to confirm an Option, ready to pre-pay, etc… HRES 
+may 
+cancel an Option in case of no news from SO
+, we may lose the space if not prepaid in time etc. 
+HRES 
+is not to f
+ollow
+ up/chase SO
+.
+2) 
+Cancellation 
+D
+eadlines
+ 
+–
+H
+RES will create a
+n alert 
+ONLY for cases earlier than 3
+1 
+D
+ays
+ (ex: 32D, 45D, 60D, etc) 
+prior overnight
+ + add a buffer days (
+see below about buffer days
+). 
+HRES 
+WON’T create a deadline for cases 
+31
+D or less prior overnight, 
+except for FIT bookings (9pax or less) for which a Cancellation Deadline must always be created with an expected shorter deadline
+.
+Alerts
+ to be
+ directed to 
+Sales Assistant
+. HRES is free to decide to also set themselves (Hotel Booker), but it’s not a must. 
+SO
+s
+ are responsible to request HRES to cancel a hotel on time
+. 
+HRES won’t follow up/chase SO
+.
+ 
+3) Buffer
+ Day
+s 
+Cancellation Deadlines: 
+HRES will create 
+alert with 
+a 
+5D
+ (not workdays) buffer – Ex: hotel gives 06Apr deadline. HRES creates a deadline for the 01Apr
+Option and 
+Prepayment
+ 
+Deadlines
+: HRES will create 
+alerts 
+with the 
+adequate number of buffer days depending on the situation
+. 
+E.g. 
+prepayment by VCC are quicker than bank transfers, etc…
+ 
+HRES will mention the ‘
+effective
+’ deadline info (given by hotels) in field 
+Message
+
+===== Slide 10 =====
+Hotel alerts 2
+4) 
+N
+on-contracted hotels
+-
+HRES will 
+input conditions as provided by hotels
+ 
+in
+ Internal Comments. 
+For 
+contracted
+ hotels, 
+SO
+s
+ to check by own in 
+Supplier DB
+, when necessary
+.
+5)
+ Alerts created by SO
+ 
+May 
+SO
+ 
+wish to create a
+n alert 
+by own
+, SO is free to do so.
+ 
+It should be directed 
+to Sales Assistant 
+ONLY 
+(not to Hotel Booker)
+.
+6) 
+Deadline extention
+May SO need a 
+deadline extension
+, SO to write to HRES 
+asap when receiving the 
+a
+lert
+, with the new wished deadline, in order to give enough time to HRES to negotiate with hotel
+. 
+SO to request such extensions during workdays (being careful about destinations’ public holidays)
+. 
+7) Double-Triple bookings
+HRES 
+will 
+set an
+ alert 
+Other
+ with
+ Message
+ ‘
+Double booking
+’
+. 
+Each HRES team is free to decide how many days prior
+ 
+to set such a deadline for
+. 
+Can be a short deadline from the time double-triple bookings are confirmed, or 45D, 60D, or earlier prior overnight.
+ Alert to be directed to 
+Sales Assistant
+ 
+and 
+Hotel Booker
+.
+ 
+SO are responsible to 
+advi
+se 
+hotels to keep 
+and release as only they know which hotel Agent/we chose.
+ 
+May a 
+SO not 
+advi
+s
+e timely
+, HRES shall 
+escalate to Sales Ops Managers
+.
+
+===== Slide 11 =====
+Rooms in a hotel booking form 
+12.04.04
+ 
+Service name 
+(room type on the left) gives information on 
+how many pax stay in a room and what is the bed type 
+(Single (1), TSU/DSU (1), Twin (2), Double (2), Triple (3). Don‘t select option 
+Suites 
+in room type left column, despite it is included in a drop-down list, as then DOS may count with wrong pax number. 
+Room category
+ (Standard, Superior, Executive, Deluxe, Suite etc.) should be selected from the column on the right. Driver/Courier Rooms are NOT included in Pax number in a hotel booking form and room category can not be specified there. But these will be included in correspondence, itinerary and vouchers.
+Above example means: 1 standard single room, 4 standard twin rooms, 1 driver room (of any category) and two Junior Suites, one for one pax (single occupancy) and the other for three pax (triple occupancy). Total for 12+1 pax + 1 driver.
+
+===== Slide 12 =====
+City tax 
+12.04.07
+City tax 
+is a type of local tax that is imposed by a city or municipality. It
+s main purpose is to support tourism promotion, local events, public facitilies and other 
+infrastructure for tourists. In spa cities it can be known as spa tax. 
+City tax 
+is 
+charged by
+ hotels, pensions, vacation rentals and other accommodation facilities.
+City tax 
+is 
+charged to 
+visitors staying overnight in a destination. 
+City tax 
+can be a 
+fixed amount 
+per person per night
+ (e.g. 2 EUR pppn)
+ or can be calculated as a 
+percentage from a room rate
+ per night
+ (e.g. 4% from a gross room rate). In some destinations its amount depends on hotel category. 
+City tax 
+information is inseparable part of 
+every hotel 
+contract. 
+City tax 
+payment method can be 
+PAYMENT ON SPOT
+ or 
+INCLUDED
+ in the invoice (which means paid by invoice). Some countries or cities have 
+NO CITY TAX 
+(e.g. majority of Scandinavian destinations).
+
+===== Slide 13 =====
+Confirmed Price 
+12.04.08  
+TWB 
+(Twin per person rate):		
+T
+WB rate divided by two = ½ TWB rate
+Sgl
+. Supp 
+(Single Supplement): 
+The supplement 
+to half twin 
+needed in order to stay in a 
+SWB room.
+ 
+½ 
+TWB rate + 
+Sgl
+.
+ 
+Supp rate = Single room rate
+TSU Supp 
+(Twin for single use supplement): 
+The supplement 
+to half twin 
+needed in order to stay in a TSU room. 
+½ 
+TWB rate + TSU Supp rate = TSU room rate
+3rd 
+Reduct
+. 
+(Third reduction): 
+How much less the third person needs to pay (compared to TWB 
+per person 
+rate), when staying in a 
+TRP 
+room.
+3 x 
+½ 
+TWB rate – Triple room rate = 3rd 
+Reduct
+3 x 
+½ 
+TWB rate – 3rd 
+Reduct
+. = T
+RP 
+room rate
+If 3rd Reduct. amount is positive
+ - TRP room rate is lower than 3 x ½ twin.
+If 3rd Reduct. amount is negative - TRP room rates is higher than 3 x ½ twin
+
+===== Slide 14 =====
+Confirmed Price  
+Luggage: 
+total cost of luggage service both ways, in/out together, always inserted under 1st day
+Breakfast: 
+Rate 0.01 means that service is included in the room rate
+Lunch/Dinner: 
+DOS automatically counts with meals for driver(s) and guide(s), rate 0.01 means that service is incl in the room rate
+Driver 
+Cost/Guide cost: 
+cost of driver/guide room (negotiated rate or single room rate)
+Additional Cost 
+(Per Group/Per Person)
+: 
+Cost of extra services to be described in Confirmed Price Remarks.
+Partial Cancellation Fee Amt 
+(Per Group)
+:
+ 
+Total cost of late reduction fee per group, CXL Fee Reason has be be selected
+
+===== Slide 15 =====
+Confirmed Price  
+Status of any booking can‘t be changed to 
+Confirmed
+ without rate inserted 
+15
+.
+2
+.0 
+Price Type: 
+20.
+1
+.0 
+	
+Quos Contracted 
+– comes automatically from Quos, actual price is non-editable
+DOS Special
+ – to be inserted manually, actual price is editable	
+Complimentary
+ - to be used 
+in case service is 
+f
+ree
+ of 
+c
+harge
+ (
+e.g
+.
+ 
+negotiated service for inspection/fam trip, t
+able reservation, mass service booking etc.)
+, do not add D
+OS Special
+ of
+ 
+0.01 but select Complimentary
+Cancellation Fee 
+– to be used in case the whole booking gets cancelled and cancellation fee will be charged. Status of such booking must be cancelled or cancellation email sent. 
+20.3.0

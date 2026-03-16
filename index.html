@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DOS Learning Platform</title>
+    <meta name="description" content="Learning platform for Dolphin Operating System (DOS) training." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="appShell">
+      <aside class="sidebar" aria-label="Course navigation">
+        <div class="brand">
+          <div class="brandTitle">DOS Learning</div>
+          <div class="brandSub">Dolphin Operating System</div>
+        </div>
+
+        <div class="sidebarSection">
+          <div class="sidebarHeading">Days</div>
+          <nav id="daysNav" class="daysNav" aria-label="Days"></nav>
+        </div>
+
+        <div class="sidebarSection">
+          <div class="sidebarHeading">Progress</div>
+          <div id="progressSummary" class="progressSummary">Loading…</div>
+        </div>
+
+        <div class="sidebarFooter">
+          <button id="resetProgressBtn" class="button buttonSecondary" type="button">
+            Reset local progress
+          </button>
+        </div>
+      </aside>
+
+      <main class="main" aria-live="polite">
+        <header class="topbar">
+          <div class="breadcrumbs" id="breadcrumbs"></div>
+          <div class="topbarRight">
+            <a class="link" href="#/">Home</a>
+          </div>
+        </header>
+
+        <section id="view" class="view"></section>
+      </main>
+    </div>
+
+    <noscript>
+      <div class="noscript">
+        This learning platform requires JavaScript enabled.
+      </div>
+    </noscript>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

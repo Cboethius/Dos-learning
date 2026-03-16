@@ -1,0 +1,38 @@
+===== Booking indicators 2026 =====
+Booking indicator | Description | Supplier Type where it's technically possible in DOS | Indicator Added by | Comments Beata
+Allotment | Booking is from Allotment but not possible to use the allotment from DOS (i.e. contract and allotment not uploaded yet, future allotment) | HTL | DO
+Auto | Booking confirmed Automatically from Allotment (when auto confirmation from allotment is enabled and booking eligible) | HTL | auto
+Booked on MAT | Do not book at GOH, wait until MAT | all | ALL | used mainly for HTL as land services are generally booked on MAT
+Driver | Separate booking form for a Driver room | HTL | DO
+ETA | Not Used - to be REMOVED | HTL | -
+Future Contract | Booking confirmed with Contracted Rates, but contract is not ready yet (i.e.contract still under nego or loading), allows to Confirm w/o rates | HTL | DO
+Guaranteed | Used by TPE - booking Accepted by Agent, no need to query/double-check with SO | HTL | SO
+Handled by SO | Booking in DO segment, handled by SO (exception) | all | SO
+Handled Locally | Swiss mainly (guide expences) | all | DO
+High | Confirmed Price is higher than Target Rate (OB) | all | DO | used very occassionally only, mainly for HTL
+Incl In Swiss Pass | Swiss only. TRN Bookings requiring NO E-Tickets/PDF document as they are included in Swiss Travel Pass | all | DO
+JTB allotment | Using rooms from JTB Allotment (allotment reduced inTDS) | HTL | DO
+KickOut | In case of Kickout from hotel, on the hotel that relocated the group | all | DO | used for HTL
+KickOut Avoided | Kickout is successfully negotiated away | HTL | DO
+KT Transfer | PAR/ZRH use it for "to be cancelled" allotment bookings, to possibly transfer allotment space from one group to another | HTL | DO
+Loc | Not Used - to be REMOVED | all | -
+Low | Confirmed Price is lower than Target Rate (UB) | all | DO | used very occassionally only, mainly for HTL
+Man | Not Used - to be REMOVED | all | -
+Must Content | The content or condition of the service is a MUST (e.g. Local speciality dish to be included in RST menu, hotel location, hotel equipment etc.) | all | SO
+Must To Have | Particular supplier is a MUST supplier, no alternative | all | SO
+Not Accepted by SO | Sales has not accepted the hotel for some reason (rates, location, blacklisted), but we keep the hotel confirmed for safety | HTL | DO
+Not Booked By KT (For Masters Only) | Service arranged by agent or clients directly, booking only added for info, to be used only in a Master tour | all | SO
+Not Yet Open For Sales | Pending because not possible to book yet | all | DO
+On Option | Booking held on option, fix confirmation should be sent to supplier within deadline otherwise option expires and booking is released by supplier | all | DO | used mainly for HTL as land services hardly ever worked with options
+Online | Booking has been confirmed via Partners functionalities (temporarily disabled) | all | auto
+OTA | Booked via online travel agent (e.g. Hotelbeds) website | HTL | ALL
+Overbooking | HTL is overbooked as per guideline related to materialization prediction | all | DO | used for HTL
+Partial | Confirmed only a part of the requested rooms/seats or a temporary confirmation of a different room layout. | HTL/ENT/TRN/FRY | DO
+Pre-purchased booking | Booking confirmed and already sold to the agent (agent guarantees payment to KT) | ENT/TRN | DO
+Provisional | Swiss mainly. Details are subject to change. (Used mainly for Glacier Express Train Booking) | all | DO
+Request sent Offline | Request sent to supplier with external systems i.e. not from DOS (via outlook e-mail, supplier's web, phone etc.) | all | DO
+Semi-flex | If request is semi-flexible, part of optimization process | HTL | SO | used very occassionally only
+Ticketed | Bookings requiring E-Ticket/PDF document and these uploaded in Partners | ENT/OTH/TRN | DO
+To Be Approved by SO | Spain mainly - request to approve has been sent to SO and DO is waiting for a response, applies when booking is booked an paid at the same time | all | DO
+TRP Not Poss | Not possible to confirm triple rooms (if hotel doesn't have them at all or TRP not available for our booking, to be clarified in internal comments) | HTL | DO
+Visa | Wait for VISA approvals for groups and need assistance from hotels to get Visa letters. | HTL | DO | used very occassionally only

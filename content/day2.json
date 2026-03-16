@@ -1,0 +1,815 @@
+{
+  "id": "day2",
+  "title": "Day 2",
+  "description": "Test flow: start with the booking form outside. Passing the topic quiz unlocks the booking form inside. Passing that unlocks Difficult periods (with required mini-tests per chapter). Pass requires >85%.",
+  "slidesPdf": null,
+  "slidesPptx": "./imports/uploads/NS 2026-March_HRES_DAY2-1.pptx",
+  "slidesImagesDir": "./assets/slides/day2/images",
+  "embedSlidesPdf": false,
+  "studyGuide": {
+    "mustKnow": [
+      "Outside: know what booking statuses, indicators, and common symbols mean before you message/confirm/cancel anything.",
+      "Inside: know how to enter Edit mode, fill mandatory (*) fields, enter dates/times correctly, and understand room type vs room category.",
+      "Difficult periods: treat warnings/alerts as risk controls; understand buffer days and when contracted conditions are checked in Supplier DB."
+    ],
+    "beforeQuiz": [
+      "Be able to explain what “On Option” implies operationally (deadlines + alerts).",
+      "Be able to explain why confirmation can be blocked if confirmed pricing/rates are missing.",
+      "Be able to explain why difficult periods and alerts exist (risk + deadlines + conditions)."
+    ],
+    "keyTerms": [
+      "Booking status",
+      "Booking indicator",
+      "Symbol",
+      "On Option",
+      "Partial",
+      "Difficult period",
+      "Alert",
+      "Buffer days",
+      "Supplier DB",
+      "Mandatory fields (*)",
+      "Edit mode",
+      "Room type",
+      "Room category",
+      "City tax",
+      "Confirmed price"
+    ]
+  },
+  "resources": [
+    {
+      "label": "Booking indicators (XLSX)",
+      "href": "./imports/uploads/NS 2026-March_HRES_Booking Indicators-1.xlsx"
+    },
+    {
+      "label": "Booking indicators (text extract)",
+      "href": "./imports/uploads/NS 2026-March_HRES_Booking Indicators-1.txt"
+    },
+    {
+      "label": "Booking form study notes (DOCX)",
+      "href": "./imports/uploads/study%20notes.docx"
+    },
+    {
+      "label": "Booking form study notes (text extract)",
+      "href": "./imports/uploads/study%20notes.txt"
+    },
+    {
+      "label": "DOS study notes 2 (DOCX)",
+      "href": "./imports/uploads/dos%20study%20notes%202.docx"
+    },
+    {
+      "label": "DOS study notes 2 (text extract)",
+      "href": "./imports/uploads/dos%20study%20notes%202.txt"
+    }
+  ],
+  "topics": [
+    {
+      "id": "difficult_periods_alerts_supplier_db",
+      "title": "Difficult periods & hotel alerts (and when to check Supplier DB)",
+      "slug": "difficult-periods-hotel-alerts-supplier-db",
+      "summary": "Learn why difficult periods and alerts exist, what they protect you from, and what to do when you see a warning.",
+      "estimatedMinutes": 25,
+      "slidePages": { "from": 8, "to": 10 },
+      "keyPoints": [
+        "Difficult periods create warnings on save when a booking overlaps special/contract/event conditions.",
+        "Alerts exist to prevent missed deadlines (option, prepayment, cancellation, double bookings).",
+        "For contracted hotels, Sales may need to check Supplier DB when necessary."
+      ],
+      "lessonSections": [
+        {
+          "title": "Chapter 1: Difficult periods — what they are and why you get a warning",
+          "refs": ["06.5.3"],
+          "bullets": [
+            "A difficult period is a time window where special rules apply. It’s not a suggestion — it’s a risk signal.",
+            "Supplier difficult/special period: comes from the supplier’s master/contract conditions (e.g., blackout dates, renovations, minimum stay, mandatory dinner, special payment/cancellation rules).",
+            "City difficult/special period: comes from events/fairs impacting availability/rates/conditions for a destination; it is set at destination (city) level and affects all bookings in that destination for that period.",
+            "What you see in the booking form can appear in two places:",
+            "1) POP‑UP message on save/edit (the “Do you want to continue?” dialog).",
+            "2) ON‑SCREEN message at the top of the booking form (can be copied/pasted).",
+            "Important detail from the study notes: not all supplier types show the warning the same way forever. For many supplier types, the pop‑up appears only on the first edit/save after the booking was created.",
+            "How to work with it: treat the warning as a required checkpoint; confirm what the difficult period means before you continue."
+          ],
+          "callout": "Treat difficult period warnings as a required review step, not as ‘noise’. If both destination and supplier difficult periods apply, you may see two messages in turn.",
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-002.png", "caption": "Where difficult periods/close periods are configured (buttons example)" },
+            { "src": "./assets/screenshots/study-notes/shot-003.png", "caption": "KT Master: destination (city) difficult period list (example)" },
+            { "src": "./assets/screenshots/study-notes/shot-013.png", "caption": "Example pop‑up shown on save/edit when booking overlaps a difficult period" },
+            { "src": "./assets/screenshots/study-notes/shot-014.png", "caption": "Example on‑screen difficult period message shown at the top of the booking form" }
+          ],
+          "miniQuizBank": {
+            "title": "Mini-test: Difficult period basics",
+            "questionCount": 1,
+            "questions": [
+              {
+                "id": "m1",
+                "prompt": "A difficult period warning appears when saving a booking. What should you do?",
+                "correct": "Treat it as a required review step and confirm conditions/impact before continuing",
+                "wrong": [
+                  "Ignore it—warnings are informational only",
+                  "Delete the booking immediately",
+                  "Confirm the booking to make the warning disappear"
+                ],
+                "explanation": "The warning is meant to prevent non-compliant or unworkable bookings."
+              },
+              {
+                "id": "m2",
+                "prompt": "Where can difficult period information show up in a booking form (per notes)?",
+                "correct": "As a pop-up on save/edit and as an on-screen message at the top of the booking form",
+                "wrong": [
+                  "Only as an email after confirmation",
+                  "Only inside booking indicators",
+                  "Only in the tour document"
+                ],
+                "explanation": "Notes describe both pop-up warnings and on-screen top messages."
+              }
+            ]
+          }
+        },
+        {
+          "title": "Chapter 2: Difficult period display rules — what shows where (from study notes)",
+          "bullets": [
+            "Destination vs Supplier level: difficult periods can exist at both destination (city) level and supplier level; both can affect the same booking.",
+            "Pop‑up behavior (summary):",
+            "- HTL: pop‑up appears on edit/save (always).",
+            "- GUI: pop‑up appears on edit/save (always).",
+            "- MTC: pop‑up appears on first edit/save only.",
+            "- Other supplier types (excluding HTL/GUI/MTC): pop‑up appears on first edit/save only.",
+            "On‑screen message at the top of the booking form (summary):",
+            "- Destination‑level message: shown for HTL, MTC, and GUI bookings.",
+            "- Supplier‑level message: shown for HTL and GUI bookings (not MTC).",
+            "Operational meaning: if you only rely on “does it still pop up?”, you can miss conditions on some supplier types after the first save. Always review the booking form top message and/or the underlying master data when needed."
+          ],
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-006.png", "caption": "Pop‑up warning example (difficult/special period)" }
+          ],
+          "miniQuizBank": {
+            "title": "Mini-test: Display rules",
+            "questionCount": 1,
+            "questions": [
+              {
+                "id": "m1",
+                "prompt": "Which supplier types continue to show difficult period pop-ups on further edit/saves (per notes summary)?",
+                "correct": "HTL and GUI",
+                "wrong": [
+                  "All supplier types",
+                  "Only MTC",
+                  "Only TRN and ENT"
+                ],
+                "explanation": "Notes summarize that HTL and GUI continue showing the pop-up; many others show it only on first edit/save."
+              },
+              {
+                "id": "m2",
+                "prompt": "Destination-level difficult period messages at the top of the booking form are shown for which supplier types (per notes)?",
+                "correct": "HTL, MTC and GUI",
+                "wrong": [
+                  "Only HTL",
+                  "All supplier types",
+                  "Only MTC"
+                ],
+                "explanation": "Notes specify the top message behavior differs by supplier type."
+              }
+            ]
+          }
+        },
+        {
+          "title": "Chapter 3: Hotel alerts — what the system is trying to protect you from",
+          "refs": ["4.3.7"],
+          "bullets": [
+            "Alerts exist to prevent missed deadlines that cause cost, lost space, or service failure.",
+            "Option & prepayment alerts: created in all cases; typically directed to Sales Assistant (and sometimes Hotel Booker).",
+            "Cancellation alerts: created for cases earlier than 31 days prior overnight (with exceptions for FIT rules).",
+            "Buffer days: alerts include buffer (e.g., 5 calendar days) so ops acts before the hotel’s hard deadline."
+          ],
+          "miniQuizBank": {
+            "title": "Mini-test: Alerts & buffers",
+            "questionCount": 1,
+            "questions": [
+              {
+                "id": "m1",
+                "prompt": "Why are buffer days used for deadlines (e.g., 5 days before the hotel’s deadline)?",
+                "correct": "To give operations time to act before the hard deadline and reduce risk",
+                "wrong": [
+                  "To delay work as long as possible",
+                  "Because DOS cannot store real deadlines",
+                  "To avoid sending any alerts"
+                ],
+                "explanation": "Buffer days protect against missed deadlines and give room for workflow/negotiation."
+              }
+            ]
+          }
+        },
+        {
+          "title": "Chapter 4: Contracted vs non‑contracted hotels — where conditions live",
+          "bullets": [
+            "Non‑contracted: conditions may be entered in Internal Comments based on what the hotel provides.",
+            "Contracted: conditions are expected to be in the contract; when needed, Sales checks Supplier DB.",
+            "Why it matters: the source of truth changes based on contracted status—using the wrong source can create wrong assumptions about deadlines or conditions."
+          ],
+          "callout": "If you don’t know whether it’s contracted, don’t guess—confirm using the tools/process your team uses.",
+          "miniQuizBank": {
+            "title": "Mini-test: Source of truth",
+            "questionCount": 1,
+            "questions": [
+              {
+                "id": "m1",
+                "prompt": "For a contracted hotel, where are conditions typically checked when needed (per slide guidance)?",
+                "correct": "Supplier DB (by Sales) when necessary",
+                "wrong": [
+                  "Only in Internal Comments",
+                  "Only in personal email threads",
+                  "Only in the booking indicators XLSX"
+                ],
+                "explanation": "Contracted conditions are expected in master/contract data; Supplier DB is referenced when necessary."
+              }
+            ]
+          }
+        }
+      ],
+      "practiceSteps": [
+        "Explain the difference between a supplier difficult period and a city difficult period.",
+        "Describe what you do when a difficult period warning appears (before you save/finalize).",
+        "Explain why buffer days exist for deadlines."
+      ],
+      "quizBank": {
+        "title": "Topic quiz: Difficult periods & alerts",
+        "description": "You must pass all mini-tests in the chapters first. Pass requires >85%. Retakes generate a new version.",
+        "questionCount": 7,
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": "A difficult period warning appears when you save. What should you do?",
+            "correct": "Treat it as a required review step and confirm conditions/impact before proceeding",
+            "wrong": [
+              "Ignore it—warnings are informational only",
+              "Delete the booking immediately",
+              "Confirm the booking to override the warning"
+            ],
+            "explanation": "It’s meant to prevent non-compliant or unworkable bookings."
+          },
+          {
+            "id": "q2",
+            "prompt": "Why do alerts use buffer days (e.g., 5 days before hotel deadline)?",
+            "correct": "To give operations time to act before the hard deadline and reduce risk",
+            "wrong": [
+              "To delay work as long as possible",
+              "Because DOS cannot store real deadlines",
+              "To avoid communicating deadlines to Sales"
+            ],
+            "explanation": "Buffer protects against missed deadlines and gives room for workflow/negotiation."
+          },
+          {
+            "id": "q3",
+            "prompt": "Difficult periods can be set at which levels in DOS (per notes)?",
+            "correct": "Destination (city) level and supplier level",
+            "wrong": [
+              "Only at tour level",
+              "Only at booking indicator level",
+              "Only inside correspondence history"
+            ],
+            "explanation": "Notes describe destination-level and supplier-level difficult periods."
+          },
+          {
+            "id": "q4",
+            "prompt": "Which supplier types keep showing the difficult period pop-up on further edit/saves (per notes)?",
+            "correct": "HTL and GUI",
+            "wrong": [
+              "All supplier types",
+              "Only MTC",
+              "Only ENT and TRN"
+            ],
+            "explanation": "Notes summarize different pop-up behavior by supplier type."
+          },
+          {
+            "id": "q5",
+            "prompt": "For contracted hotels, where are conditions typically checked when needed (per slide guidance)?",
+            "correct": "Supplier DB (by Sales) when necessary",
+            "wrong": [
+              "Only in Internal Comments",
+              "Only in personal email threads",
+              "Only in booking indicators"
+            ],
+            "explanation": "Contracted conditions are expected in master/contract data."
+          },
+          {
+            "id": "q6",
+            "prompt": "What is the main purpose of hotel alerts?",
+            "correct": "To prevent missed deadlines that cause cost, lost space, or service failure",
+            "wrong": [
+              "To replace booking indicators",
+              "To auto-confirm all bookings",
+              "To hide difficult period warnings"
+            ],
+            "explanation": "Alerts are about deadline risk management."
+          },
+          {
+            "id": "q7",
+            "prompt": "If a booking overlaps a difficult period at both destination and supplier level, what can happen when you save?",
+            "correct": "Two messages may be displayed in turn",
+            "wrong": [
+              "No messages will be shown",
+              "Only one message is possible by design",
+              "The booking will auto-cancel"
+            ],
+            "explanation": "Notes mention that two messages can be displayed in turn."
+          },
+          {
+            "id": "q8",
+            "prompt": "Where can on-screen difficult period info appear (in addition to pop-ups) for some supplier types?",
+            "correct": "At the top of the booking form as a message",
+            "wrong": [
+              "Only in the booking indicator XLSX",
+              "Only in the invoices view",
+              "Only in the room category list"
+            ],
+            "explanation": "Notes describe a top-of-booking-form message that can be copied."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hotel_booking_form_outside_statuses_indicators_symbols",
+      "title": "Hotel booking form (outside): statuses, indicators, symbols",
+      "slug": "hotel-booking-form-outside-statuses-indicators-symbols",
+      "summary": "Learn the key operational signals you must interpret correctly before you email/confirm/cancel anything.",
+      "estimatedMinutes": 30,
+      "unlockByDefault": true,
+      "unlocksTopicId": "hotel_booking_form_inside_rooms_alerts_city_tax_pricing",
+      "slidePages": { "from": 5, "to": 6 },
+      "keyPoints": [
+        "Booking statuses influence what actions/outputs are appropriate and available.",
+        "Booking indicators are standardized flags—use the reference if unsure (and learn the few that require extra process).",
+        "Symbols are standardized—don’t guess; check the documentation."
+      ],
+      "lessonSections": [
+        {
+          "title": "Chapter 1: Booking statuses — what they mean in work terms",
+          "refs": ["15.0.0", "15.1.0"],
+          "bullets": [
+            "A status is not just a label: it tells you where the booking is in the process and what can be done next.",
+            "Manual vs automatic: understand whether the system or a user is driving the status change (this affects expectation and troubleshooting).",
+            "Final vs pending: treat pending as “still needs work/verification” and final as “ready/locked in” (your exact workflow may define the boundary).",
+            "Why it matters: many operational mistakes are caused by acting as if a booking is confirmed/final when it is not."
+          ]
+        },
+        {
+          "title": "Chapter 2: Booking indicators — how to use them (and how not to)",
+          "refs": ["16.0.0", "16.1.0", "16.2.0–16.2.5"],
+          "bullets": [
+            "Indicators are short, standardized flags that communicate important context to anyone working on the booking.",
+            "How to use them: treat them as decision support (“handle this booking differently because…”), not as a replacement for reading the booking.",
+            "How to avoid misuse: don’t invent meanings—use the booking indicators reference when you’re unsure.",
+            "Why it’s important: consistent indicators make handovers and teamwork possible; inconsistent use creates confusion.",
+            "Important: some indicators trigger an expected process (not just a label). Examples include Partial, On Option, Future Contract, KickOut / KickOut Avoided, and Not accepted by SO."
+          ],
+          "callout": "If you’re unsure, open the Booking Indicators reference (resource link on the Day page)."
+          ,
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-001.png", "caption": "Example: booking indicator visible from a tour list (highlighted)" },
+            { "src": "./assets/screenshots/study-notes/shot-008.png", "caption": "Example: booking details section showing where a booking indicator can appear" }
+          ]
+        },
+        {
+          "title": "Chapter 3: Key indicators that change your workflow (from study notes 2)",
+          "bullets": [
+            "Partial: use when the supplier confirmed less rooms/nights than requested. Expect follow-up, alerts, and a ‘confirmed rooms’ section to update.",
+            "On Option: use when the booking is held on option with a deadline. Always set alerts (with buffer days) and communicate deadline clearly to Sales.",
+            "Future Contract: use when confirming with contracted rates but contract/rates are not loaded yet. This often requires a specific ‘Confirmed (Future Contract)’ function and a booking number step.",
+            "KickOut / KickOut Avoided: use to mark relocation situations and track agreed outcome; expected statuses differ (cancelled-kickout vs confirmed-kickout-avoided).",
+            "Not accepted by SO: use when Sales did not accept the hotel; keep confirmed for safety while alternative is found; internal comments must include the reason."
+          ],
+          "callout": "Rule of thumb: indicators are communication, but some indicators also imply mandatory follow-up actions (alerts, internal comments, status changes).",
+          "images": [
+            { "src": "./assets/screenshots/study-notes-2/shot-031.png", "caption": "Indicator selection list (example) — the most-used indicators highlighted" },
+            { "src": "./assets/screenshots/study-notes-2/shot-032.png", "caption": "Example status text: Cancelled – KickOut" },
+            { "src": "./assets/screenshots/study-notes-2/shot-033.png", "caption": "Example status text: Confirmed – KickOut Avoided" }
+          ]
+        },
+        {
+          "title": "Chapter 4: Symbols in DOS (2.4.0) — quick reference (what it means + what to do)",
+          "refs": ["2.4.0"],
+          "bullets": [
+            "Use this table as your “recognize → interpret → act” guide.",
+            "Rule: if you’re not 100% sure, do not guess — verify using the official reference or your team’s agreed process.",
+            "Some symbols are general (in operations/views); some are specific to Messaging or HTL PIC views."
+          ],
+          "table": {
+            "title": "Symbols cheat-sheet (from DOS study notes 2)",
+            "headers": ["Icon", "Name / where you see it", "Meaning", "What you should do"],
+            "rows": [
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-001.png", "alt": "Green ball icon" },
+                  "Green ball (Operations views)",
+                  "Agent has been invoiced by Tumlare.",
+                  "Treat as invoiced state (don’t resend / don’t assume payment steps are pending). If you need more context, open the booking/tour and confirm the related financial/process status."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-007.png", "alt": "Blue check mark icon" },
+                  "Blue check (Pending operations)",
+                  "Pending caused by supplier/internal operational reasons. Reason must be explained in Internal Comment.",
+                  "Open booking form and read Internal Comment. Add/confirm the reason and next step; set an alert if a deadline/follow-up is required."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-008.png", "alt": "Yellow check mark icon" },
+                  "Yellow check (Pending sales)",
+                  "Pending caused by sales; reason must be explained in Internal Comment.",
+                  "Check Internal Comment to understand what Sales is blocking. If you need a decision, communicate the exact question and deadline to Sales and set an alert."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-004.png", "alt": "Red flag icon" },
+                  "Red flag (Flagged tour)",
+                  "Tour requires special attention. Reason must be in Tour document.",
+                  "Open the Tour document and read the reason. Follow any special handling instructions before actioning bookings."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-002.png", "alt": "Exclamation point icon" },
+                  "Exclamation point (Operations)",
+                  "Cancellation email sent to hotel closer than 35 days prior arrival.",
+                  "Treat as higher-risk cancellation timing. Verify cancellation conditions/fees and ensure correspondence/history is complete and correct."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-006.png", "alt": "Paperclip icon" },
+                  "Paperclip (Operations views / emails)",
+                  "Attachment present in the booking or email contains an attachment.",
+                  "Open attachments to verify you’re using the correct/most recent file. Confirm it is attached to the correct booking/segment level."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-005.png", "alt": "Yellow medallion icon" },
+                  "Yellow medallion (Operations)",
+                  "Booking needs prepayment (invoice or credit card).",
+                  "Confirm payment method and deadline; set an alert if needed. Coordinate with responsible role before confirmation deadlines."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-019.png", "alt": "Yellow triangle icon" },
+                  "Yellow triangle (Messaging)",
+                  "Difficult dates of hotels, visible on pax/date change alerts.",
+                  "Treat as difficult period signal: review conditions and confirm feasibility/impact before finalizing changes; ensure alerts/deadlines are updated."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-010.png", "alt": "Red ball + blue down arrow icon" },
+                  "Red ball + blue down arrow (Messaging)",
+                  "Decrease in number of pax.",
+                  "Re-check rooming, rates, and cancellation conditions. Update booking form and any required correspondence, then confirm no deadlines are missed."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-014.png", "alt": "Red ball + blue up arrow icon" },
+                  "Red ball + blue up arrow (Messaging)",
+                  "Increase in number of pax.",
+                  "Confirm additional rooms/services availability and costs. Update booking form fields and communicate changes; set/update alerts where needed."
+                ]
+              },
+              {
+                "cells": [
+                  { "img": "./assets/screenshots/study-notes-2/shot-013.png", "alt": "Red ball icon" },
+                  "Red ball (Messaging)",
+                  "Date change alert (tour departure date changed by Sales).",
+                  "Re-check all impacted bookings (availability, rates, deadlines). Confirm difficult period warnings and update alerts/correspondence as needed."
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "practiceSteps": [
+        "Pick 3 indicators from the reference and explain what each one signals in one sentence (and whether it implies follow-up actions).",
+        "Explain one example of how a status would change your next action.",
+        "Describe what you do when you see an unfamiliar symbol (no guessing)."
+      ],
+      "quizBank": {
+        "title": "Topic quiz: Statuses, indicators, symbols",
+        "description": "Pass requires >85%. Retakes generate a new version.",
+        "questionCount": 7,
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": "What is the main purpose of a booking indicator?",
+            "correct": "To communicate important context/conditions about a booking to anyone working on it",
+            "wrong": [
+              "To permanently lock the booking so it cannot be edited",
+              "To replace the need for supplier confirmation",
+              "To automatically send booking correspondence"
+            ],
+            "explanation": "Indicators are standardized operational flags used by the team."
+          },
+          {
+            "id": "q2",
+            "prompt": "What’s the correct behavior when you see an unfamiliar DOS symbol?",
+            "correct": "Check the official/manual reference so you don’t misinterpret it",
+            "wrong": [
+              "Guess based on the icon and proceed quickly",
+              "Ignore it—it rarely matters",
+              "Delete and recreate the booking"
+            ],
+            "explanation": "Symbols are standardized; guessing leads to wrong actions."
+          },
+          {
+            "id": "q3",
+            "prompt": "Why do booking statuses matter in daily work?",
+            "correct": "They signal workflow state and often affect which actions/outputs are appropriate",
+            "wrong": [
+              "They only change the UI color",
+              "They don’t affect operations",
+              "They are only used by Sales"
+            ],
+            "explanation": "Treat status as a workflow signal, not decoration."
+          },
+          {
+            "id": "q4",
+            "prompt": "Which indicator most clearly implies you must set an alert to track a deadline?",
+            "correct": "On Option",
+            "wrong": [
+              "Pink bookings",
+              "Green ball icon",
+              "Blue booking line"
+            ],
+            "explanation": "Option bookings require deadline tracking and clear communication."
+          },
+          {
+            "id": "q5",
+            "prompt": "What does the paperclip symbol usually mean in KT Operations views?",
+            "correct": "An attachment is present in the booking (or the email contains an attachment)",
+            "wrong": [
+              "The booking is confirmed",
+              "The booking is in a difficult period",
+              "The booking has been invoiced"
+            ],
+            "explanation": "Paperclip indicates attachments; always verify you’re on the correct record before using them."
+          },
+          {
+            "id": "q6",
+            "prompt": "A blue check mark symbol indicates which type of pending (per the notes)?",
+            "correct": "Pending operations (supplier/internal operational reasons) and a reason must be in Internal Comment",
+            "wrong": [
+              "Pending sales and a reason must be in Supplier Note",
+              "The booking is deleted",
+              "The booking is automatically reconfirmed"
+            ],
+            "explanation": "Pending symbols must be backed by a clear reason in Internal Comment."
+          },
+          {
+            "id": "q7",
+            "prompt": "What does a red flag on a tour indicate?",
+            "correct": "Flagged tour requiring special attention; reason must be in Tour document",
+            "wrong": [
+              "Booking has an attachment",
+              "Booking is in city tax included mode",
+              "Booking is confirmed without rates"
+            ],
+            "explanation": "Always read the Tour document reason before actioning."
+          },
+          {
+            "id": "q8",
+            "prompt": "Which indicator is used when the supplier confirmed less rooms/nights than requested?",
+            "correct": "Partial",
+            "wrong": [
+              "Future Contract",
+              "Must Content",
+              "Guaranteed"
+            ],
+            "explanation": "Partial requires follow-up; update confirmed rooms or leave clear internal remarks."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hotel_booking_form_inside_rooms_alerts_city_tax_pricing",
+      "title": "Hotel booking form (inside): rooms, alerts, city tax, confirmed pricing",
+      "slug": "hotel-booking-form-inside-rooms-alerts-city-tax-pricing",
+      "summary": "Learn where data is edited, why each section exists, and how to enter pricing safely so confirmations can be done correctly.",
+      "estimatedMinutes": 35,
+      "unlocksTopicId": "difficult_periods_alerts_supplier_db",
+      "slidePages": { "from": 11, "to": 15 },
+      "keyPoints": [
+        "Opening & editing: booking forms open locked; you must enter Edit mode to change fields.",
+        "Mandatory fields: red asterisk (*) means the field must be filled to save/confirm safely.",
+        "Drop‑downs are often connected to Supplier Database (use the triangle/enter/type‑ahead).",
+        "Dates/times must be entered in DOS format (ddmmyy / 4 digits).",
+        "Rooms: room type vs room category; avoid choices that make DOS count pax incorrectly.",
+        "City tax must be recorded correctly based on contract/manual rules.",
+        "Confirmed Price must be populated; some statuses can’t be confirmed without rates."
+      ],
+      "lessonSections": [
+        {
+          "title": "Chapter 1: Booking forms basics (12.0.0) — what a booking form is",
+          "refs": ["12.0.0"],
+          "bullets": [
+            "What it is: each supplier/service in a tour has its own booking form containing the relevant operational data for that booking.",
+            "How booking forms are created: either transferred from QUOS to DOS (typically by Sales Assistant/PIC) or created by Local PIC/Hotel PIC when needed.",
+            "Why this structure matters: it keeps each supplier booking separate, so dates/rates/rooms/conditions don’t get mixed between services."
+          ],
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-007.png", "caption": "Example booking form overview (hotel booking form screen)" }
+          ]
+        },
+        {
+          "title": "Chapter 2: Opening & editing — how to unlock fields safely",
+          "bullets": [
+            "Opening: from the tour list, locate the correct booking/service and open the booking form (double click the booking/service).",
+            "Locked by default: when a booking form opens, fields are locked (nothing editable) to prevent accidental changes.",
+            "How to enter Edit mode: click the Edit button on the Action Bar OR double-click within the booking form.",
+            "How you know it’s editable: brackets appear around fields; this is your visual confirmation that edits will be saved.",
+            "Finish correctly: when done, click Save on the Action Bar."
+          ],
+          "callout": "Safety habit: confirm you are on the correct booking/segment (View Pane / booking identity) before you enter Edit mode and save.",
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-009.png", "caption": "Edit mode example: brackets indicate fields are editable" }
+          ]
+        },
+        {
+          "title": "Chapter 3: Mandatory fields (*) — what they mean and how to avoid save/confirm errors",
+          "bullets": [
+            "Mandatory fields are marked with a red asterisk (*).",
+            "Meaning: you must fill these fields for a valid booking form state (and to avoid downstream issues).",
+            "Practical workflow: before saving, scan the form for missing mandatory fields and fill them in one pass.",
+            "Why it matters: missing mandatory data often blocks status changes or produces incorrect outputs."
+          ],
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-010.png", "caption": "Note example: fields marked with * are mandatory" },
+            { "src": "./assets/screenshots/study-notes/shot-011.png", "caption": "Example of a mandatory field (City *)" }
+          ]
+        },
+        {
+          "title": "Chapter 4: Drop‑down lists & Supplier Database — selecting values correctly",
+          "bullets": [
+            "Many fields use drop‑down lists (a small triangle icon).",
+            "Why: the list is often connected to Supplier Database, so only valid master data values can be selected.",
+            "How to use a drop‑down quickly:",
+            "- Click the triangle to open the list.",
+            "- Or place the cursor in the field and press Enter.",
+            "- Or type the first letters of what you need (type‑ahead).",
+            "Why it matters: using master data values keeps reporting and outputs consistent and prevents invalid entries."
+          ],
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-012.png", "caption": "Drop‑down list example (triangle opens selectable values)" }
+          ]
+        },
+        {
+          "title": "Chapter 5: Date & time fields — the exact input format DOS expects",
+          "bullets": [
+            "Date format: ddmmyy (no separators). Example: 01.12.2021 → enter 011221, then save; DOS displays 01-Dec-2021.",
+            "Time format: 4 digits (24h). Example: 6 pm → enter 1800, then save; DOS displays 18:00.",
+            "Why it matters: incorrect formats can lead to wrong dates/times in bookings and outputs, and can also cause save/validation issues.",
+            "Workflow tip: enter dates/times first, then save once—avoid partial saves that can trigger warnings unnecessarily."
+          ],
+          "images": [
+            { "src": "./assets/screenshots/study-notes/shot-008.png", "caption": "Booking details example where date/time fields are shown" }
+          ]
+        },
+        {
+          "title": "Chapter 6: Rooms (12.04.04) — room type vs room category (and why it matters)",
+          "refs": ["12.04.04"],
+          "bullets": [
+            "Room type (left): tells DOS how many pax and bed configuration (single, twin, double, triple). Wrong choice can make DOS count pax incorrectly.",
+            "Room category (right): standard/superior/deluxe etc. It describes product level, not pax count.",
+            "Driver/courier rooms: handled differently from guest pax count, but still appear in outputs (correspondence/itinerary/vouchers).",
+            "Why it matters: incorrect room structure causes incorrect outputs, pricing, and operational misunderstandings."
+          ]
+        },
+        {
+          "title": "Chapter 7: City tax (12.04.07) — what it is and how to record it safely",
+          "refs": ["12.04.07"],
+          "bullets": [
+            "City tax is a destination tax charged to overnight visitors. It may be fixed per person/night or a percentage of the room rate.",
+            "Source of truth: city tax rules are part of hotel contract; sometimes referenced via internal manuals/contract documentation.",
+            "Payment method: payment on spot vs included in invoice; record correctly to avoid customer/supplier mismatches.",
+            "Why it matters: city tax mistakes create cost disputes and incorrect customer expectation."
+          ]
+        },
+        {
+          "title": "Chapter 8: Confirmed Price (12.04.08+) — what it means and why DOS blocks confirmation without rates",
+          "refs": ["12.04.08", "15.2.0", "20.1.0"],
+          "bullets": [
+            "Confirmed Price is what is actually agreed/confirmed (including supplements and negotiated changes).",
+            "Rule from slides: a booking status cannot be changed to Confirmed without a rate inserted.",
+            "Know key components: per person vs per group costs, supplements (single, TSU), and meal/service costs where relevant.",
+            "Why it’s important: confirmation without correct rates causes downstream financial and operational issues."
+          ],
+          "callout": "Before confirming: ensure you’re on the correct booking/segment (View Pane) AND the confirmed rate fields are populated correctly."
+        }
+      ],
+      "practiceSteps": [
+        "Open a booking form and explain what tells you it’s currently locked vs editable.",
+        "Enter Edit mode, identify two mandatory fields (*) and explain why missing mandatory data causes issues.",
+        "Use a drop‑down list (triangle / Enter / type‑ahead) and explain why it’s connected to Supplier Database master data.",
+        "Enter one date and one time using DOS format (ddmmyy / 4 digits) and explain why exact format matters.",
+        "Explain the difference between room type and room category using one example.",
+        "Explain what “payment on spot” vs “included in invoice” means for city tax handling.",
+        "Explain why DOS blocks confirmation when rates are missing, and what you check before confirming."
+      ],
+      "quizBank": {
+        "title": "Topic quiz: Booking form inside",
+        "description": "Pass requires >85%. Retakes generate a new version.",
+        "questionCount": 7,
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": "How can you make fields editable in a booking form?",
+            "correct": "Click Edit in the Action Bar or double‑click inside the booking form",
+            "wrong": [
+              "Close and reopen the booking form until it unlocks automatically",
+              "You can’t—booking forms are always locked",
+              "Only Sales can unlock booking forms"
+            ],
+            "explanation": "Booking forms open locked by default; Edit mode unlocks fields for changes."
+          },
+          {
+            "id": "q2",
+            "prompt": "What does a red asterisk (*) on a booking form field mean?",
+            "correct": "The field is mandatory and must be filled",
+            "wrong": [
+              "The field is read-only forever",
+              "The field is optional and can be skipped",
+              "The field is automatically filled from emails"
+            ],
+            "explanation": "Mandatory fields must be filled to avoid save/confirm issues."
+          },
+          {
+            "id": "q3",
+            "prompt": "What is the correct input format for a date field (per study notes)?",
+            "correct": "ddmmyy with no separators (e.g., 011221)",
+            "wrong": [
+              "dd/mm/yyyy with slashes (e.g., 01/12/2021)",
+              "Month name + year (e.g., Dec 2021)",
+              "yyyy-mm-dd (e.g., 2021-12-01)"
+            ],
+            "explanation": "Study notes specify ddmmyy with no full stops/slashes/spaces."
+          },
+          {
+            "id": "q4",
+            "prompt": "What is the correct input format for a time field (per study notes)?",
+            "correct": "Four digits (24h), e.g., 1800",
+            "wrong": [
+              "6 pm",
+              "18:00 with a colon only",
+              "6:00 PM with AM/PM"
+            ],
+            "explanation": "Time fields are entered as four digits."
+          },
+          {
+            "id": "q5",
+            "prompt": "Why is it important to choose the correct room type (left column) in the rooms section?",
+            "correct": "Because it affects how DOS counts pax and can cause incorrect outputs if wrong",
+            "wrong": [
+              "Because it only changes the visual layout of the screen",
+              "Because it automatically sets city tax rules",
+              "Because it changes the tour document"
+            ],
+            "explanation": "Room type impacts pax counting and downstream docs/pricing logic."
+          },
+          {
+            "id": "q6",
+            "prompt": "Why might DOS prevent you from setting a booking to Confirmed (per slide rule)?",
+            "correct": "Because a rate has not been inserted (confirmed price missing)",
+            "wrong": [
+              "Because the booking has no attachments",
+              "Because the booking is older than 31 days prior overnight",
+              "Because a booking indicator is present"
+            ],
+            "explanation": "Slides state the status can’t be changed to Confirmed without a rate inserted."
+          },
+          {
+            "id": "q7",
+            "prompt": "Why are some drop‑down lists connected to Supplier Database?",
+            "correct": "So only valid master data values can be selected",
+            "wrong": [
+              "To hide values from operations",
+              "To make data entry slower on purpose",
+              "So users can type any value freely"
+            ],
+            "explanation": "Using master data keeps reporting and outputs consistent."
+          },
+          {
+            "id": "q8",
+            "prompt": "Which statement best describes room category (right column) compared to room type (left column)?",
+            "correct": "Room category describes product level (standard/superior/etc.), not pax count",
+            "wrong": [
+              "Room category defines pax count and bed type",
+              "Room category automatically confirms the booking",
+              "Room category replaces confirmed price fields"
+            ],
+            "explanation": "Room type drives pax/bed logic; category describes the product level."
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": null
+}
+
